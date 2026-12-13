@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?aid style="50" type="snippet" readerVersion="6.0" featureSet="513" product="22.0(10)" ?>
+<?aid SnippetType="InCopyInterchange"?>
+<Document DOMVersion="22.0" Self="d">
+	<Color Self="Color/Black" Model="Process" Space="CMYK" ColorValue="0 0 0 100" ColorOverride="Specialblack" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Black" ColorEditable="false" ColorRemovable="false" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch3" />
+	<Color Self="Color/C=0 M=0 Y=100 K=0" Model="Process" Space="CMYK" ColorValue="0 0 100 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=0 M=0 Y=100 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch6" />
+	<Color Self="Color/C=0 M=100 Y=0 K=0" Model="Process" Space="CMYK" ColorValue="0 100 0 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=0 M=100 Y=0 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch5" />
+	<Color Self="Color/C=100 M=0 Y=0 K=0" Model="Process" Space="CMYK" ColorValue="100 0 0 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=100 M=0 Y=0 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch4" />
+	<Color Self="Color/C=100 M=90 Y=10 K=0" Model="Process" Space="CMYK" ColorValue="100 90 10 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=100 M=90 Y=10 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch9" />
+	<Color Self="Color/C=15 M=100 Y=100 K=0" Model="Process" Space="CMYK" ColorValue="15 100 100 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=15 M=100 Y=100 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch7" />
+	<Color Self="Color/C=75 M=5 Y=100 K=0" Model="Process" Space="CMYK" ColorValue="75 5 100 0" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="C=75 M=5 Y=100 K=0" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch8" />
+	<Color Self="Color/Cyan" Model="Process" Space="CMYK" ColorValue="100 0 0 0" ColorOverride="Hiddenreserved" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Cyan" ColorEditable="false" ColorRemovable="false" Visible="false" SwatchCreatorID="7937" SwatchColorGroupReference="n" />
+	<Color Self="Color/Magenta" Model="Process" Space="CMYK" ColorValue="0 100 0 0" ColorOverride="Hiddenreserved" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Magenta" ColorEditable="false" ColorRemovable="false" Visible="false" SwatchCreatorID="7937" SwatchColorGroupReference="n" />
+	<Color Self="Color/Paper" Model="Process" Space="CMYK" ColorValue="0 0 0 0" ColorOverride="Specialpaper" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Paper" ColorEditable="true" ColorRemovable="false" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch2" />
+	<Color Self="Color/Registration" Model="Registration" Space="CMYK" ColorValue="100 100 100 100" ColorOverride="Specialregistration" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Registration" ColorEditable="false" ColorRemovable="false" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch1" />
+	<Color Self="Color/Yellow" Model="Process" Space="CMYK" ColorValue="0 0 100 0" ColorOverride="Hiddenreserved" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="Yellow" ColorEditable="false" ColorRemovable="false" Visible="false" SwatchCreatorID="7937" SwatchColorGroupReference="n" />
+	<Color Self="Color/夜空の紺（文字）" Model="Process" Space="RGB" ColorValue="31 39 71" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="夜空の紺（文字）" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatchb" />
+	<Color Self="Color/赤（HP・まちがい）" Model="Process" Space="RGB" ColorValue="228 87 46" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="赤（HP・まちがい）" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatcha" />
+	<Ink Self="Ink/$ID/Process Cyan" Name="$ID/Process Cyan" Angle="75" ConvertToProcess="false" Frequency="70" NeutralDensity="0.61" PrintInk="true" TrapOrder="1" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Magenta" Name="$ID/Process Magenta" Angle="15" ConvertToProcess="false" Frequency="70" NeutralDensity="0.76" PrintInk="true" TrapOrder="2" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Yellow" Name="$ID/Process Yellow" Angle="0" ConvertToProcess="false" Frequency="70" NeutralDensity="0.16" PrintInk="true" TrapOrder="3" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Black" Name="$ID/Process Black" Angle="45" ConvertToProcess="false" Frequency="70" NeutralDensity="1.7" PrintInk="true" TrapOrder="4" InkType="Normal" />
+	<Swatch Self="Swatch/None" Name="None" ColorEditable="false" ColorRemovable="false" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatch0" />
+	<StrokeStyle Self="StrokeStyle/$ID/Solid" StrokeStyleType="$ID/" Name="$ID/Solid" />
+	<FontFamily Self="di41" Name="小塚明朝 Pr6N">
+		<Font Self="di41Fontn小塚明朝 Pr6N R" FontFamily="小塚明朝 Pr6N" Name="小塚明朝 Pr6N R" PostScriptName="KozMinPr6N-Regular" Status="Installed" FontStyleName="R" FontType="OpenTypeCID" WritingScript="1" FullName="KozMinPr6N-Regular" FullNameNative="小塚明朝 Pr6N R" FontStyleNameNative="R" PlatformName="$ID/" Version="Version 7.001;hotconv 1.0.107;makeotfexe 2.5.65593" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="di9d" Name="Myriad Pro">
+		<Font Self="di9dFontnMyriad Pro Regular" FontFamily="Myriad Pro" Name="Myriad Pro Regular" PostScriptName="MyriadPro-Regular" Status="Installed" FontStyleName="Regular" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro" FullNameNative="Myriad Pro" FontStyleNameNative="Regular" PlatformName="$ID/" Version="Version 2.115;PS 2.000;hotconv 1.0.81;makeotf.lib2.5.63406" TypekitID="TkD-6851-2d1dbef567c22fed69eb6b57cd08f2aa8cc23f1c" />
+		<Font Self="di9dFontnMyriad Pro Italic" FontFamily="Myriad Pro" Name="Myriad Pro Italic" PostScriptName="MyriadPro-It" Status="Installed" FontStyleName="Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Italic" FullNameNative="Myriad Pro Italic" FontStyleNameNative="Italic" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+		<Font Self="di9dFontnMyriad Pro Bold" FontFamily="Myriad Pro" Name="Myriad Pro Bold" PostScriptName="MyriadPro-Bold" Status="Installed" FontStyleName="Bold" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Bold" FullNameNative="Myriad Pro Bold" FontStyleNameNative="Bold" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+		<Font Self="di9dFontnMyriad Pro Bold Italic" FontFamily="Myriad Pro" Name="Myriad Pro Bold Italic" PostScriptName="MyriadPro-BoldIt" Status="Installed" FontStyleName="Bold Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Bold Italic" FullNameNative="Myriad Pro Bold Italic" FontStyleNameNative="Bold Italic" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="di9e" Name="Minion Pro">
+		<Font Self="di9eFontnMinion Pro Regular" FontFamily="Minion Pro" Name="Minion Pro Regular" PostScriptName="MinionPro-Regular" Status="Installed" FontStyleName="Regular" FontType="OpenTypeCFF" WritingScript="0" FullName="Minion Pro" FullNameNative="Minion Pro" FontStyleNameNative="Regular" PlatformName="$ID/" Version="Version 2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="di10e" Name="FOT-UD丸ゴ_ラージ Pr6N">
+		<Font Self="di10eFontnFOT-UD丸ゴ_ラージ Pr6N M" FontFamily="FOT-UD丸ゴ_ラージ Pr6N" Name="FOT-UD丸ゴ_ラージ Pr6N M" PostScriptName="UDMarugo_LargePr6N-M" Status="Installed" FontStyleName="M" FontType="OpenTypeCID" WritingScript="1" FullName="FOT-UDMarugo_Large Pr6N M" FullNameNative="FOT-UD丸ゴ_ラージ Pr6N M" FontStyleNameNative="M" PlatformName="$ID/" Version="Version 2.000 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590" TypekitID="TkD-35676-d9f6ddcac766b98929f1c699c6eb5c1ffb65ffd3" />
+		<Font Self="di10eFontnFOT-UD丸ゴ_ラージ Pr6N B" FontFamily="FOT-UD丸ゴ_ラージ Pr6N" Name="FOT-UD丸ゴ_ラージ Pr6N B" PostScriptName="UDMarugo_LargePr6N-B" Status="Installed" FontStyleName="B" FontType="OpenTypeCID" WritingScript="1" FullName="FOT-UDMarugo_Large Pr6N B" FullNameNative="FOT-UD丸ゴ_ラージ Pr6N B" FontStyleNameNative="B" PlatformName="$ID/" Version="Version 2.001 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590" TypekitID="TkD-51884-b47bd3c681ddf1338067f742b5df66fd45088631" />
+	</FontFamily>
+	<FontFamily Self="di10f" Name="Montserrat">
+		<Font Self="di10fFontnMontserrat Medium" FontFamily="Montserrat" Name="Montserrat Medium" PostScriptName="Montserrat-Medium" Status="Installed" FontStyleName="Medium" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Medium" FullNameNative="Montserrat Medium" FontStyleNameNative="Medium" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37462-30eed621c068f841e140754c39a3476bf56d0f8f" />
+		<Font Self="di10fFontnMontserrat Bold" FontFamily="Montserrat" Name="Montserrat Bold" PostScriptName="Montserrat-Bold" Status="Installed" FontStyleName="Bold" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Bold" FullNameNative="Montserrat Bold" FontStyleNameNative="Bold" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37466-86a8836428eb19b36150c9c52d3da885e0ca5d4f" />
+		<Font Self="di10fFontnMontserrat Bold Italic" FontFamily="Montserrat" Name="Montserrat Bold Italic" PostScriptName="Montserrat-BoldItalic" Status="Installed" FontStyleName="Bold Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Bold Italic" FullNameNative="Montserrat Bold Italic" FontStyleNameNative="Bold Italic" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37467-aeaadccbaed3fa53d597512c84a9299d8df89215" />
+		<Font Self="di10fFontnMontserrat ExtraBold" FontFamily="Montserrat" Name="Montserrat ExtraBold" PostScriptName="Montserrat-ExtraBold" Status="Installed" FontStyleName="ExtraBold" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat ExtraBold" FullNameNative="Montserrat ExtraBold" FontStyleNameNative="ExtraBold" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37469-a6cfebb23e8107bcc912f02b208060e29c98dc04" />
+		<Font Self="di10fFontnMontserrat Black" FontFamily="Montserrat" Name="Montserrat Black" PostScriptName="Montserrat-Black" Status="Installed" FontStyleName="Black" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Black" FullNameNative="Montserrat Black" FontStyleNameNative="Black" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37470-e423c581a08d3b94237441707c40632093345fa9" />
+	</FontFamily>
+	<CompositeFont Self="CompositeFont/$ID/[No composite font]" Name="$ID/[No composite font]">
+		<CompositeFontEntry Self="uaa" Name="$ID/Kanji" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="uab" Name="$ID/Kana" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをんゔゕゖゝゞァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶヷヸヹヺーヽヾ" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="uac" Name="$ID/Punctuation" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="—―‖‘’“”‥…′″∥、。〈〉《》「」『』【】〔〕〜・！（），．／：；？［］｛｝～" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="uad" Name="$ID/Symbols" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="¢£§¨¬°±´¶×÷ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωЁАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдежзийклмнопрстуфхцчшщъыьэюяё‐†‡‰※℃Å←↑→↓⇒⇔∀∂∃∇∈∋−√∝∞∠∧∨∩∪∫∬∴∵∽≒≠≡≦≧≪≫⊂⊃⊆⊇⊥⌒■□▲△▼▽◆◇○◎●◯★☆♀♂♪♭♯〃〆〇〒〓゛゜＃＄％＆＊＋－０１２３４５６７８９＜＝＞＠ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ＼＾＿｀ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ｜￠￡￢￣￥" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="uae" Name="$ID/Alphabetic" FontStyle="$ID/Regular" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters=" !&quot;#$%&amp;&apos;()*+,-./:;&lt;=&gt;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¤¥¦©ª«­®¯²³µ·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿıŒœŠšŸŽžƒˆˇ˘˙˚˛˜˝–‚„•‹›⁄€™∆∏∑≈≤≥◊ﬀﬁﬂﬃﬄﬅﬆ" Locked="true" ScaleOption="false" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">Minion Pro</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="uaf" Name="$ID/Numbers" FontStyle="$ID/Regular" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="0123456789" Locked="true" ScaleOption="false" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">Minion Pro</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+	</CompositeFont>
+	<KinsokuTable Self="KinsokuTable/$ID/kHardKinsokuName" Name="$ID/kHardKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kSoftKinsokuName" Name="$ID/kSoftKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kKoreanKinsokuName" Name="$ID/kKoreanKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kSimpChineseKinsokuName" Name="$ID/kSimpChineseKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kTradChineseKinsokuName" Name="$ID/kTradChineseKinsokuName" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName1" Name="$ID/kMojikumiDefaultName1" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName2" Name="$ID/kMojikumiDefaultName2" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName3" Name="$ID/kMojikumiDefaultName3" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName4" Name="$ID/kMojikumiDefaultName4" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName5" Name="$ID/kMojikumiDefaultName5" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName6" Name="$ID/kMojikumiDefaultName6" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName7" Name="$ID/kMojikumiDefaultName7" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName8" Name="$ID/kMojikumiDefaultName8" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName9" Name="$ID/kMojikumiDefaultName9" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName10" Name="$ID/kMojikumiDefaultName10" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName11" Name="$ID/kMojikumiDefaultName11" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName12" Name="$ID/kMojikumiDefaultName12" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName13" Name="$ID/kMojikumiDefaultName13" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName14" Name="$ID/kMojikumiDefaultName14" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName15" Name="$ID/kMojikumiDefaultName15" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName16" Name="$ID/kMojikumiDefaultName16" />
+	<RootCharacterStyleGroup Self="u89">
+		<CharacterStyle Self="CharacterStyle/$ID/[No character style]" Imported="false" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" Name="$ID/[No character style]" />
+		<CharacterStyle Self="CharacterStyle/数字" Imported="false" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" KeyboardShortcut="0 0" Name="数字" FontStyle="ExtraBold">
+			<Properties>
+				<BasedOn type="string">$ID/[No character style]</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<AppliedFont type="string">Montserrat</AppliedFont>
+			</Properties>
+		</CharacterStyle>
+		<CharacterStyle Self="CharacterStyle/強調" Imported="false" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" KeyboardShortcut="0 0" Name="強調" FillColor="Color/赤（HP・まちがい）" FontStyle="ExtraBold">
+			<Properties>
+				<BasedOn type="string">$ID/[No character style]</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<AppliedFont type="string">Montserrat</AppliedFont>
+			</Properties>
+		</CharacterStyle>
+	</RootCharacterStyleGroup>
+	<NumberingList Self="NumberingList/$ID/[Default]" Name="$ID/[Default]" ContinueNumbersAcrossStories="false" ContinueNumbersAcrossDocuments="false" />
+	<RootParagraphStyleGroup Self="u88">
+		<ParagraphStyle Self="ParagraphStyle/$ID/[No paragraph style]" Name="$ID/[No paragraph style]" Imported="false" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" FillColor="Color/Black" FontStyle="R" PointSize="9.21259842519685" HorizontalScale="100" KerningMethod="$ID/Metrics - Roman Only" Ligatures="true" PageNumberType="AutoPageNumber" StrokeWeight="0.7086614173228347" Tracking="0" Composer="HL Composer J" DropCapCharacters="0" DropCapLines="0" BaselineShift="0" Capitalization="Normal" StrokeColor="Swatch/None" HyphenateLadderLimit="3" VerticalScale="100" LeftIndent="0" RightIndent="0" FirstLineIndent="0" AutoLeading="175" AppliedLanguage="$ID/Japanese" Hyphenation="true" HyphenateAfterFirst="2" HyphenateBeforeLast="2" HyphenateCapitalizedWords="true" HyphenateWordsLongerThan="5" NoBreak="false" HyphenationZone="28.34645669291339" SpaceBefore="0" SpaceAfter="0" Underline="false" OTFFigureStyle="Default" DesiredWordSpacing="100" MaximumWordSpacing="133" MinimumWordSpacing="80" DesiredLetterSpacing="0" MaximumLetterSpacing="0" MinimumLetterSpacing="0" DesiredGlyphScaling="100" MaximumGlyphScaling="100" MinimumGlyphScaling="100" StartParagraph="Anywhere" KeepAllLinesTogether="false" KeepWithNext="0" KeepFirstLines="2" KeepLastLines="2" Position="Normal" StrikeThru="false" CharacterAlignment="AlignEmCenter" KeepLinesTogether="false" StrokeTint="-1" FillTint="-1" OverprintStroke="false" OverprintFill="false" GradientStrokeAngle="0" GradientFillAngle="0" GradientStrokeLength="-1" GradientFillLength="-1" GradientStrokeStart="0 0" GradientFillStart="0 0" Skew="0" RuleAboveLineWeight="0.7086614173228347" RuleAboveTint="-1" RuleAboveOffset="0" RuleAboveLeftIndent="0" RuleAboveRightIndent="0" RuleAboveWidth="ColumnWidth" RuleBelowLineWeight="0.7086614173228347" RuleBelowTint="-1" RuleBelowOffset="0" RuleBelowLeftIndent="0" RuleBelowRightIndent="0" RuleBelowWidth="ColumnWidth" RuleAboveOverprint="false" RuleBelowOverprint="false" RuleAbove="false" RuleBelow="false" LastLineIndent="0" HyphenateLastWord="true" ParagraphBreakType="Anywhere" SingleWordJustification="FullyJustified" OTFOrdinal="false" OTFFraction="false" OTFDiscretionaryLigature="false" OTFTitling="false" RuleAboveGapTint="-1" RuleAboveGapOverprint="false" RuleBelowGapTint="-1" RuleBelowGapOverprint="false" Justification="LeftJustified" DropcapDetail="0" PositionalForm="None" OTFMark="true" HyphenWeight="5" OTFLocale="true" HyphenateAcrossColumns="true" KeepRuleAboveInFrame="false" IgnoreEdgeAlignment="false" OTFSlashedZero="false" OTFStylisticSets="0" OTFHistorical="false" OTFContextualAlternate="true" UnderlineGapOverprint="false" UnderlineGapTint="-1" UnderlineOffset="-9999" UnderlineOverprint="false" UnderlineTint="-1" UnderlineWeight="-9999" StrikeThroughGapOverprint="false" StrikeThroughGapTint="-1" StrikeThroughOffset="-9999" StrikeThroughOverprint="false" StrikeThroughTint="-1" StrikeThroughWeight="-9999" MiterLimit="4" StrokeAlignment="OutsideAlignment" EndJoin="MiterEndJoin" SpanColumnType="SingleColumn" SplitColumnInsideGutter="6" SplitColumnOutsideGutter="0" KeepWithPrevious="false" SpanColumnMinSpaceBefore="0" SpanColumnMinSpaceAfter="0" OTFSwash="false" ParagraphShadingTint="20" ParagraphShadingOverprint="false" ParagraphShadingWidth="ColumnWidth" ParagraphShadingOn="false" ParagraphShadingClipToFrame="false" ParagraphShadingSuppressPrinting="false" ParagraphShadingLeftOffset="0" ParagraphShadingRightOffset="0" ParagraphShadingTopOffset="0" ParagraphShadingBottomOffset="0" ParagraphShadingTopOrigin="EmBoxTopOrigin" ParagraphShadingBottomOrigin="EmBoxBottomOrigin" ParagraphBorderTint="-1" ParagraphBorderOverprint="false" ParagraphBorderOn="false" ParagraphBorderGapTint="-1" ParagraphBorderGapOverprint="false" Tsume="0" LeadingAki="-1" TrailingAki="-1" KinsokuType="KinsokuPushInFirst" KinsokuHangType="None" BunriKinshi="true" RubyOpenTypePro="true" RubyFontSize="-1" RubyAlignment="RubyJIS" RubyType="PerCharacterRuby" RubyParentSpacing="RubyParent121Aki" RubyXScale="100" RubyYScale="100" RubyXOffset="0" RubyYOffset="0" RubyPosition="AboveRight" RubyAutoAlign="true" RubyParentOverhangAmount="RubyOverhangOneRuby" RubyOverhang="false" RubyAutoScaling="false" RubyParentScalingPercent="66" RubyTint="-1" RubyOverprintFill="Auto" RubyStrokeTint="-1" RubyOverprintStroke="Auto" RubyWeight="-1" KentenKind="None" KentenFontSize="-1" KentenXScale="100" KentenYScale="100" KentenPlacement="0" KentenAlignment="AlignKentenCenter" KentenPosition="AboveRight" KentenCustomCharacter="" KentenCharacterSet="CharacterInput" KentenTint="-1" KentenOverprintFill="Auto" KentenStrokeTint="-1" KentenOverprintStroke="Auto" KentenWeight="-1" Tatechuyoko="false" TatechuyokoXOffset="0" TatechuyokoYOffset="0" AutoTcy="0" AutoTcyIncludeRoman="false" Jidori="0" GridGyoudori="0" GridAlignFirstLineOnly="false" GridAlignment="None" CharacterRotation="0" RotateSingleByteCharacters="false" Rensuuji="true" ShataiMagnification="0" ShataiDegreeAngle="4500" ShataiAdjustTsume="true" ShataiAdjustRotation="false" Warichu="false" WarichuLines="2" WarichuSize="50" WarichuLineSpacing="0" WarichuAlignment="Auto" WarichuCharsBeforeBreak="2" WarichuCharsAfterBreak="2" OTFHVKana="false" OTFProportionalMetrics="false" OTFRomanItalics="false" LeadingModel="LeadingModelAkiBelow" ScaleAffectsLineHeight="false" ParagraphGyoudori="false" CjkGridTracking="false" GlyphForm="None" RubyAutoTcyDigits="0" RubyAutoTcyIncludeRoman="false" RubyAutoTcyAutoScale="true" TreatIdeographicSpaceAsSpace="true" AllowArbitraryHyphenation="false" BulletsAndNumberingListType="NoList" NumberingStartAt="1" NumberingLevel="1" NumberingContinue="true" NumberingApplyRestartPolicy="true" BulletsAlignment="LeftAlign" NumberingAlignment="LeftAlign" NumberingExpression="^#.^t" BulletsTextAfter="^t" ParagraphBorderLeftOffset="0" ParagraphBorderRightOffset="0" ParagraphBorderTopOffset="0" ParagraphBorderBottomOffset="0" ParagraphBorderStrokeEndJoin="MiterEndJoin" ParagraphBorderTopLeftCornerOption="None" ParagraphBorderTopRightCornerOption="None" ParagraphBorderBottomLeftCornerOption="None" ParagraphBorderBottomRightCornerOption="None" ParagraphBorderTopLeftCornerRadius="12" ParagraphBorderTopRightCornerRadius="12" ParagraphBorderBottomLeftCornerRadius="12" ParagraphBorderBottomRightCornerRadius="12" ParagraphShadingTopLeftCornerOption="None" ParagraphShadingTopRightCornerOption="None" ParagraphShadingBottomLeftCornerOption="None" ParagraphShadingBottomRightCornerOption="None" ParagraphShadingTopLeftCornerRadius="12" ParagraphShadingTopRightCornerRadius="12" ParagraphShadingBottomLeftCornerRadius="12" ParagraphShadingBottomRightCornerRadius="12" ParagraphBorderStrokeEndCap="ButtEndCap" ParagraphBorderWidth="ColumnWidth" ParagraphBorderTopOrigin="EmBoxTopOrigin" ParagraphBorderBottomOrigin="EmBoxBottomOrigin" ParagraphBorderTopLineWeight="1" ParagraphBorderBottomLineWeight="1" ParagraphBorderLeftLineWeight="1" ParagraphBorderRightLineWeight="1" ParagraphBorderDisplayIfSplits="false" MergeConsecutiveParaBorders="true" ProviderHyphenationStyle="HyphAll" DigitsType="DefaultDigits" Kashidas="DefaultKashidas" DiacriticPosition="OpentypePositionFromBaseline" CharacterDirection="DefaultDirection" ParagraphDirection="LeftToRightDirection" ParagraphJustification="DefaultJustification" ParagraphKashidaWidth="2" XOffsetDiacritic="0" YOffsetDiacritic="0" OTFOverlapSwash="false" OTFStylisticAlternate="false" OTFJustificationAlternate="false" OTFStretchedAlternate="false" KeyboardDirection="DefaultDirection">
+			<Properties>
+				<Leading type="enumeration">Auto</Leading>
+				<TabList type="list">
+				</TabList>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+				<RuleAboveColor type="string">Text Color</RuleAboveColor>
+				<RuleBelowColor type="string">Text Color</RuleBelowColor>
+				<RuleAboveType type="object">StrokeStyle/$ID/Solid</RuleAboveType>
+				<RuleBelowType type="object">StrokeStyle/$ID/Solid</RuleBelowType>
+				<BalanceRaggedLines type="enumeration">NoBalancing</BalanceRaggedLines>
+				<RuleAboveGapColor type="object">Swatch/None</RuleAboveGapColor>
+				<RuleBelowGapColor type="object">Swatch/None</RuleBelowGapColor>
+				<UnderlineColor type="string">Text Color</UnderlineColor>
+				<UnderlineGapColor type="object">Swatch/None</UnderlineGapColor>
+				<UnderlineType type="object">StrokeStyle/$ID/Solid</UnderlineType>
+				<StrikeThroughColor type="string">Text Color</StrikeThroughColor>
+				<StrikeThroughGapColor type="object">Swatch/None</StrikeThroughGapColor>
+				<StrikeThroughType type="object">StrokeStyle/$ID/Solid</StrikeThroughType>
+				<SpanSplitColumnCount type="enumeration">All</SpanSplitColumnCount>
+				<ParagraphShadingColor type="object">Color/Black</ParagraphShadingColor>
+				<ParagraphBorderColor type="object">Color/Black</ParagraphBorderColor>
+				<ParagraphBorderGapColor type="object">Swatch/None</ParagraphBorderGapColor>
+				<ParagraphBorderType type="object">StrokeStyle/$ID/Solid</ParagraphBorderType>
+				<Mojikumi type="enumeration">LineEndAllOneHalfEmEnum</Mojikumi>
+				<KinsokuSet type="enumeration">HardKinsoku</KinsokuSet>
+				<RubyFont type="string">$ID/</RubyFont>
+				<RubyFontStyle type="enumeration">Nothing</RubyFontStyle>
+				<RubyFill type="string">Text Color</RubyFill>
+				<RubyStroke type="string">Text Color</RubyStroke>
+				<KentenFont type="string">$ID/</KentenFont>
+				<KentenFontStyle type="enumeration">Nothing</KentenFontStyle>
+				<KentenFillColor type="string">Text Color</KentenFillColor>
+				<KentenStrokeColor type="string">Text Color</KentenStrokeColor>
+				<BulletChar BulletCharacterType="UnicodeOnly" BulletCharacterValue="8226" />
+				<NumberingFormat type="string">1, 2, 3, 4...</NumberingFormat>
+				<BulletsFont type="string">$ID/</BulletsFont>
+				<BulletsFontStyle type="enumeration">Nothing</BulletsFontStyle>
+				<AppliedNumberingList type="object">NumberingList/$ID/[Default]</AppliedNumberingList>
+				<NumberingRestartPolicies RestartPolicy="AnyPreviousLevel" LowerLevel="0" UpperLevel="0" />
+				<BulletsCharacterStyle type="object">CharacterStyle/$ID/[No character style]</BulletsCharacterStyle>
+				<NumberingCharacterStyle type="object">CharacterStyle/$ID/[No character style]</NumberingCharacterStyle>
+				<SameParaStyleSpacing type="enumeration">SetIgnore</SameParaStyleSpacing>
+			</Properties>
+		</ParagraphStyle>
+		<ParagraphStyle Self="ParagraphStyle/$ID/NormalParagraphStyle" Name="$ID/NormalParagraphStyle" Imported="false" NextStyle="ParagraphStyle/$ID/NormalParagraphStyle" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" KeyboardShortcut="0 0">
+			<Properties>
+				<BasedOn type="string">$ID/[No paragraph style]</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+			</Properties>
+		</ParagraphStyle>
+		<ParagraphStyle Self="ParagraphStyle/基本" Name="基本" Imported="false" NextStyle="ParagraphStyle/基本" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" KeyboardShortcut="0 0" FillColor="Color/夜空の紺（文字）" FontStyle="M" PointSize="11" Hyphenation="false" Justification="LeftAlign">
+			<Properties>
+				<BasedOn type="string">$ID/[No paragraph style]</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<Leading type="unit">18.5</Leading>
+				<AppliedFont type="string">FOT-UD丸ゴ_ラージ Pr6N</AppliedFont>
+			</Properties>
+		</ParagraphStyle>
+		<ParagraphStyle Self="ParagraphStyle/こたえ見出し" Name="こたえ見出し" Imported="false" NextStyle="ParagraphStyle/こたえ見出し" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" KeyboardShortcut="0 0" FillColor="Color/赤（HP・まちがい）" FontStyle="B" PointSize="12" SpaceBefore="5.669291338582678" SpaceAfter="2.267716535433071" KeepWithNext="1">
+			<Properties>
+				<BasedOn type="object">ParagraphStyle/基本</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<Leading type="unit">15</Leading>
+			</Properties>
+		</ParagraphStyle>
+		<ParagraphStyle Self="ParagraphStyle/こたえ" Name="こたえ" Imported="false" NextStyle="ParagraphStyle/こたえ" SplitDocument="false" EmitCss="true" ExtendedKeyboardShortcut="0 0 0" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="false" KeyboardShortcut="0 0" PointSize="9.5" LeftIndent="19.84251968503937" FirstLineIndent="-19.84251968503937">
+			<Properties>
+				<BasedOn type="object">ParagraphStyle/基本</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<Leading type="unit">12.4</Leading>
+				<TabList type="list">
+					<ListItem type="record">
+						<Alignment type="enumeration">LeftAlign</Alignment>
+						<AlignmentCharacter type="string">.</AlignmentCharacter>
+						<Leader type="string"></Leader>
+						<Position type="unit">19.84251968503937</Position>
+					</ListItem>
+				</TabList>
+				<AllGREPStyles type="list">
+					<ListItem type="record">
+						<AppliedCharacterStyle type="object">CharacterStyle/数字</AppliedCharacterStyle>
+						<GrepExpression type="string">[A-Za-z0-9][A-Za-z0-9,.]*</GrepExpression>
+					</ListItem>
+					<ListItem type="record">
+						<AppliedCharacterStyle type="object">CharacterStyle/強調</AppliedCharacterStyle>
+						<GrepExpression type="string">(?&lt;=\t)[a-z][-a-z,. ]*</GrepExpression>
+					</ListItem>
+				</AllGREPStyles>
+			</Properties>
+		</ParagraphStyle>
+	</RootParagraphStyleGroup>
+	<RootCellStyleGroup Self="u8e">
+		<CellStyle Self="CellStyle/$ID/[None]" AppliedParagraphStyle="ParagraphStyle/$ID/[No paragraph style]" Name="$ID/[None]" />
+	</RootCellStyleGroup>
+	<RootTableStyleGroup Self="u90">
+		<TableStyle Self="TableStyle/$ID/[No table style]" CaptionParagraphCount="0" CaptionPosition="BeforeTable" HeaderColumnCellStyle="n" TableSummary="" GraphicLeftInset="0" GraphicTopInset="0" GraphicRightInset="0" GraphicBottomInset="0" ClipContentToGraphicCell="false" TextTopInset="1.4173228346456694" TextLeftInset="1.4173228346456694" TextBottomInset="1.4173228346456694" TextRightInset="1.4173228346456694" ClipContentToTextCell="false" Name="$ID/[No table style]" StrokeOrder="BestJoins" TopBorderStrokeWeight="0.7086614173228347" TopBorderStrokeType="StrokeStyle/$ID/Solid" TopBorderStrokeColor="Color/Black" TopBorderStrokeTint="100" TopBorderStrokeOverprint="false" TopBorderStrokeGapColor="Color/Paper" TopBorderStrokeGapTint="100" TopBorderStrokeGapOverprint="false" LeftBorderStrokeWeight="0.7086614173228347" LeftBorderStrokeType="StrokeStyle/$ID/Solid" LeftBorderStrokeColor="Color/Black" LeftBorderStrokeTint="100" LeftBorderStrokeOverprint="false" LeftBorderStrokeGapColor="Color/Paper" LeftBorderStrokeGapTint="100" LeftBorderStrokeGapOverprint="false" BottomBorderStrokeWeight="0.7086614173228347" BottomBorderStrokeType="StrokeStyle/$ID/Solid" BottomBorderStrokeColor="Color/Black" BottomBorderStrokeTint="100" BottomBorderStrokeOverprint="false" BottomBorderStrokeGapColor="Color/Paper" BottomBorderStrokeGapTint="100" BottomBorderStrokeGapOverprint="false" RightBorderStrokeWeight="0.7086614173228347" RightBorderStrokeType="StrokeStyle/$ID/Solid" RightBorderStrokeColor="Color/Black" RightBorderStrokeTint="100" RightBorderStrokeOverprint="false" RightBorderStrokeGapColor="Color/Paper" RightBorderStrokeGapTint="100" RightBorderStrokeGapOverprint="false" SpaceBefore="2.834645669291339" SpaceAfter="2.834645669291339" SkipFirstAlternatingStrokeRows="0" SkipLastAlternatingStrokeRows="0" StartRowStrokeCount="0" StartRowStrokeColor="Color/Black" StartRowStrokeWeight="0.7086614173228347" StartRowStrokeType="StrokeStyle/$ID/Solid" StartRowStrokeTint="100" StartRowStrokeGapOverprint="false" StartRowStrokeGapColor="Color/Paper" StartRowStrokeGapTint="100" StartRowStrokeOverprint="false" EndRowStrokeCount="0" EndRowStrokeColor="Color/Black" EndRowStrokeWeight="0.7086614173228347" EndRowStrokeType="StrokeStyle/$ID/Solid" EndRowStrokeTint="50" EndRowStrokeOverprint="false" EndRowStrokeGapColor="Color/Paper" EndRowStrokeGapTint="100" EndRowStrokeGapOverprint="false" SkipFirstAlternatingStrokeColumns="0" SkipLastAlternatingStrokeColumns="0" StartColumnStrokeCount="0" StartColumnStrokeColor="Color/Black" StartColumnStrokeWeight="0.7086614173228347" StartColumnStrokeType="StrokeStyle/$ID/Solid" StartColumnStrokeTint="100" StartColumnStrokeOverprint="false" StartColumnStrokeGapColor="Color/Paper" StartColumnStrokeGapTint="100" StartColumnStrokeGapOverprint="false" EndColumnStrokeCount="0" EndColumnStrokeColor="Color/Black" EndColumnStrokeWeight="0.7086614173228347" EndColumnLineStyle="StrokeStyle/$ID/Solid" EndColumnStrokeTint="50" EndColumnStrokeOverprint="false" EndColumnStrokeGapColor="Color/Paper" EndColumnStrokeGapTint="100" EndColumnStrokeGapOverprint="false" ColumnFillsPriority="false" SkipFirstAlternatingFillRows="0" SkipLastAlternatingFillRows="0" StartRowFillColor="Color/Black" StartRowFillCount="0" StartRowFillTint="20" StartRowFillOverprint="false" EndRowFillCount="0" EndRowFillColor="Swatch/None" EndRowFillTint="100" EndRowFillOverprint="false" SkipFirstAlternatingFillColumns="0" SkipLastAlternatingFillColumns="0" StartColumnFillCount="0" StartColumnFillColor="Color/Black" StartColumnFillTint="20" StartColumnFillOverprint="false" EndColumnFillCount="0" EndColumnFillColor="Swatch/None" EndColumnFillTint="100" EndColumnFillOverprint="false" HeaderRegionSameAsBodyRegion="true" FooterRegionSameAsBodyRegion="true" LeftColumnRegionSameAsBodyRegion="true" RightColumnRegionSameAsBodyRegion="true" HeaderRegionCellStyle="n" FooterRegionCellStyle="n" LeftColumnRegionCellStyle="n" RightColumnRegionCellStyle="n" BodyRegionCellStyle="CellStyle/$ID/[None]" />
+		<TableStyle Self="TableStyle/$ID/[Basic Table]" CaptionPosition="AfterTable" ExtendedKeyboardShortcut="0 0 0" Name="$ID/[Basic Table]" KeyboardShortcut="0 0">
+			<Properties>
+				<BasedOn type="string">$ID/[No table style]</BasedOn>
+			</Properties>
+		</TableStyle>
+	</RootTableStyleGroup>
+	<TinDocumentDataObject>
+		<Properties>
+			<GaijiRefMaps><![CDATA[/////wAAAAAAAAAA]]></GaijiRefMaps>
+		</Properties>
+	</TinDocumentDataObject>
+	<FootnoteOption EnableStraddling="true" StartAt="1" Prefix="" Suffix="" FootnoteTextStyle="ParagraphStyle/$ID/NormalParagraphStyle" FootnoteMarkerStyle="CharacterStyle/$ID/[No character style]" SeparatorText="　" SpaceBetween="0" Spacer="0" FootnoteFirstBaselineOffset="LeadingOffset" FootnoteMinimumFirstBaselineOffset="0" EosPlacement="false" NoSplitting="false" RuleOn="true" RuleLineWeight="1" RuleTint="100" RuleGapTint="100" RuleGapOverprint="false" RuleOverprint="false" RuleLeftIndent="0" RuleWidth="72" RuleOffset="0" ContinuingRuleOn="true" ContinuingRuleLineWeight="1" ContinuingRuleTint="100" ContinuingRuleGapTint="100" ContinuingRuleOverprint="false" ContinuingRuleGapOverprint="false" ContinuingRuleLeftIndent="0" ContinuingRuleWidth="288" ContinuingRuleOffset="0">
+		<Properties>
+			<FootnoteNumberingStyle type="enumeration">Arabic</FootnoteNumberingStyle>
+			<RestartNumbering type="enumeration">DontRestart</RestartNumbering>
+			<ShowPrefixSuffix type="enumeration">NoPrefixSuffix</ShowPrefixSuffix>
+			<MarkerPositioning type="enumeration">RubyMarker</MarkerPositioning>
+			<RuleType type="object">StrokeStyle/$ID/Solid</RuleType>
+			<RuleColor type="object">Color/Black</RuleColor>
+			<RuleGapColor type="object">Swatch/None</RuleGapColor>
+			<ContinuingRuleType type="object">StrokeStyle/$ID/Solid</ContinuingRuleType>
+			<ContinuingRuleColor type="object">Color/Black</ContinuingRuleColor>
+			<ContinuingRuleGapColor type="object">Swatch/None</ContinuingRuleGapColor>
+		</Properties>
+	</FootnoteOption>
+	<ConditionalTextPreference ShowConditionIndicators="ShowIndicators" ActiveConditionSet="n" />
+	<EndnoteOption EndnoteTitle="後注" EndnoteTitleStyle="ParagraphStyle/$ID/NormalParagraphStyle" StartEndnoteNumberAt="1" EndnoteMarkerStyle="CharacterStyle/$ID/[No character style]" EndnoteTextStyle="ParagraphStyle/$ID/NormalParagraphStyle" EndnoteSeparatorText="　" EndnotePrefix="" EndnoteSuffix="">
+		<Properties>
+			<EndnoteNumberingStyle type="enumeration">Arabic</EndnoteNumberingStyle>
+			<RestartEndnoteNumbering type="enumeration">Continuous</RestartEndnoteNumbering>
+			<EndnoteMarkerPositioning type="enumeration">RubyMarker</EndnoteMarkerPositioning>
+			<ScopeValue type="enumeration">EndnoteDocumentScope</ScopeValue>
+			<FrameCreateOption type="enumeration">NewPage</FrameCreateOption>
+			<ShowEndnotePrefixSuffix type="enumeration">NoPrefixSuffix</ShowEndnotePrefixSuffix>
+		</Properties>
+	</EndnoteOption>
+	<XMLTag Self="XMLTag/Root" Name="Root">
+		<Properties>
+			<TagColor type="enumeration">LightBlue</TagColor>
+		</Properties>
+	</XMLTag>
+	<CrossReferenceFormat Self="u9f" Name="段落全体とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="u9fBuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="u9fBuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="u9fBuildingBlock2" BlockType="FullParagraphBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="u9fBuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua0" Name="段落全体" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua0BuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua0BuildingBlock1" BlockType="FullParagraphBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua0BuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua1" Name="段落テキストとページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua1BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua1BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua1BuildingBlock2" BlockType="ParagraphTextBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua1BuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua2" Name="段落テキスト" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua2BuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua2BuildingBlock1" BlockType="ParagraphTextBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua2BuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua3" Name="段落番号とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua3BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua3BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの " AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua3BuildingBlock2" BlockType="ParagraphNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua4" Name="段落番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua4BuildingBlock0" BlockType="ParagraphNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua5" Name="テキストアンカー名とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua5BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua5BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua5BuildingBlock2" BlockType="BookmarkNameBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua5BuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua6" Name="テキストアンカー名" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua6BuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua6BuildingBlock1" BlockType="BookmarkNameBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua6BuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua7" Name="ページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua7BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua7BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページ" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<Story Self="uf5" IsEndnoteStory="false" TrackChanges="false" StoryTitle="p15_244_ステージ 1　はじまりの草原" AppliedNamedGrid="n">
+		<Properties>
+			<AppliedIndexInstance type="enumeration">Nothing</AppliedIndexInstance>
+		</Properties>
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="9.2125984251969" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<MetadataPacketPreference>
+			<Properties>
+				<Contents><![CDATA[<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 10.0-c000 1.000000, 0000/00/00-00:00:00        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"
+            xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/"
+            xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#">
+         <xmp:CreateDate>2026-12-13T11:28:21+09:00</xmp:CreateDate>
+         <xmp:MetadataDate>2026-12-13T11:28:21+09:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2026-12-13T11:28:21+09:00</xmp:ModifyDate>
+         <xmp:CreatorTool>Adobe InDesign 22.0 (Macintosh)</xmp:CreatorTool>
+         <xmp:PageInfo>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpTPg:PageNumber>1</xmpTPg:PageNumber>
+                  <xmpGImg:format>JPEG</xmpGImg:format>
+                  <xmpGImg:width>512</xmpGImg:width>
+                  <xmpGImg:height>512</xmpGImg:height>
+                  <xmpGImg:image>/9j/4AAQSkZJRgABAgEASABIAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAASAAAAAEA&#xA;AQBIAAAAAQAB/+4AE0Fkb2JlAGSAAAAAAQUAAklE/9sAhAAKBwcHBwcKBwcKDgkJCQ4RDAsLDBEU&#xA;EBAQEBAUEQ8RERERDxERFxoaGhcRHyEhISEfKy0tLSsyMjIyMjIyMjIyAQsJCQ4MDh8XFx8rIx0j&#xA;KzIrKysrMjIyMjIyMjIyMjIyMjIyMjI+Pj4+PjJAQEBAQEBAQEBAQEBAQEBAQEBAQED/wAARCAIA&#xA;AWoDAREAAhEBAxEB/8QBogAAAAcBAQEBAQAAAAAAAAAABAUDAgYBAAcICQoLAQACAgMBAQEBAQAA&#xA;AAAAAAABAAIDBAUGBwgJCgsQAAIBAwMCBAIGBwMEAgYCcwECAxEEAAUhEjFBUQYTYSJxgRQykaEH&#xA;FbFCI8FS0eEzFmLwJHKC8SVDNFOSorJjc8I1RCeTo7M2F1RkdMPS4ggmgwkKGBmElEVGpLRW01Uo&#xA;GvLj88TU5PRldYWVpbXF1eX1ZnaGlqa2xtbm9jdHV2d3h5ent8fX5/c4SFhoeIiYqLjI2Oj4KTlJ&#xA;WWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+hEAAgIBAgMFBQQFBgQIAwNtAQACEQMEIRIxQQVRE2Ei&#xA;BnGBkTKhsfAUwdHhI0IVUmJy8TMkNEOCFpJTJaJjssIHc9I14kSDF1STCAkKGBkmNkUaJ2R0VTfy&#xA;o7PDKCnT4/OElKS0xNTk9GV1hZWltcXV5fVGVmZ2hpamtsbW5vZHV2d3h5ent8fX5/c4SFhoeIiY&#xA;qLjI2Oj4OUlZaXmJmam5ydnp+So6SlpqeoqaqrrK2ur6/9oADAMBAAIRAxEAPwDs2KuxV2KuxV2K&#xA;uxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2Ku&#xA;xV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2Kux&#xA;V2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV2KuxV&#xA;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&#xA;VmmdECxhX5ninqVBIG9AeXtkDppCg2jXwIJIryV4/JzDn6t7yD9AkIjCjhKlFVXoN5a9MkNJ5sT2&#xA;l3R+33fqbPlGZpllN8tFpVfQBBI7tykbketC1SMfypvn9iP5RFVw/a5fJsSlKXPwLHHG6enszI6O&#xA;z/b/AGglMRpB3qe0ib2696+HyrJB6AjvQBBIku8IJqoiDcW9Sq8vT3p44RpiK3RLtASu48xXP3/r&#xA;btPK01nIssV6oKssn9wBVkWVEJpJvtKa1qTjHTGJ5oya8TFGP2+79TIsyXBdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdir&#xA;sVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirs&#xA;VdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsV&#xA;dirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVd&#xA;irsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdirsVdi&#xA;rsVdirsVdirsVdirsVdir//Z</xmpGImg:image>
+               </rdf:li>
+            </rdf:Seq>
+         </xmp:PageInfo>
+         <xmpMM:InstanceID>xmp.iid:cb06437e-69c7-4c76-a8c3-db9a7fe903a5</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:1369d404-8488-4ef4-92c7-04bb514696e6</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:1369d404-8488-4ef4-92c7-04bb514696e6</xmpMM:OriginalDocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>created</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:1369d404-8488-4ef4-92c7-04bb514696e6</stEvt:instanceID>
+                  <stEvt:when>2026-12-13T11:28:21+09:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:cb06437e-69c7-4c76-a8c3-db9a7fe903a5</stEvt:instanceID>
+                  <stEvt:when>2026-12-13T11:28:21+09:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>converted</stEvt:action>
+                  <stEvt:parameters>from application/x-indesign to application/x-incopy</stEvt:parameters>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>converted</stEvt:action>
+                  <stEvt:parameters>from application/x-indesign to application/x-incopy</stEvt:parameters>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <dc:format>application/x-indesign</dc:format>
+         <dc:title>
+            <rdf:Alt>
+               <rdf:li xml:lang="x-default">p15_244_ステージ 1　はじまりの草原</rdf:li>
+            </rdf:Alt>
+         </dc:title>
+         <xmpTPg:Colorants>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>黒</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>0</xmpG:cyan>
+                  <xmpG:magenta>0</xmpG:magenta>
+                  <xmpG:yellow>0</xmpG:yellow>
+                  <xmpG:black>100</xmpG:black>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>紙色</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>0</xmpG:cyan>
+                  <xmpG:magenta>0</xmpG:magenta>
+                  <xmpG:yellow>0</xmpG:yellow>
+                  <xmpG:black>0</xmpG:black>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>レジストレーション</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>100</xmpG:cyan>
+                  <xmpG:magenta>100</xmpG:magenta>
+                  <xmpG:yellow>100</xmpG:yellow>
+                  <xmpG:black>100</xmpG:black>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpTPg:Colorants>
+         <xmpTPg:Fonts>
+            <rdf:Bag>
+               <rdf:li rdf:parseType="Resource">
+                  <stFnt:fontName>Montserrat-ExtraBold</stFnt:fontName>
+                  <stFnt:fontFamily>Montserrat</stFnt:fontFamily>
+                  <stFnt:fontFace>ExtraBold</stFnt:fontFace>
+                  <stFnt:fontType>OpenTypeCFF</stFnt:fontType>
+                  <stFnt:versionString>Montserrat-ExtraBoldVersion 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775</stFnt:versionString>
+                  <stFnt:composite>false</stFnt:composite>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stFnt:fontName>UDMarugo_LargePr6N-B</stFnt:fontName>
+                  <stFnt:fontFamily>FOT-UDMarugo_Large Pr6N</stFnt:fontFamily>
+                  <stFnt:fontFace>B</stFnt:fontFace>
+                  <stFnt:fontType>OpenTypeCID</stFnt:fontType>
+                  <stFnt:versionString>UDMarugo_LargePr6N-BVersion 2.001 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590</stFnt:versionString>
+                  <stFnt:composite>false</stFnt:composite>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stFnt:fontName>UDMarugo_LargePr6N-M</stFnt:fontName>
+                  <stFnt:fontFamily>FOT-UDMarugo_Large Pr6N</stFnt:fontFamily>
+                  <stFnt:fontFace>M</stFnt:fontFace>
+                  <stFnt:fontType>OpenTypeCID</stFnt:fontType>
+                  <stFnt:versionString>UDMarugo_LargePr6N-MVersion 2.000 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590</stFnt:versionString>
+                  <stFnt:composite>false</stFnt:composite>
+               </rdf:li>
+            </rdf:Bag>
+         </xmpTPg:Fonts>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="r"?>]]></Contents>
+			</Properties>
+		</MetadataPacketPreference>
+		<StandaloneDocumentPreference PageHeight="841.889763778" PageWidth="595.275590551" TextAreaWidth="481.8897637793465" TextAreaDepth="0" TextAreaDepthUnit="DepthColumnInches" FrameType="TextFrameType" StoryOrientation="Horizontal" CharacterAki="0" LineAki="6.909448818897637" HorizontalScale="100" VerticalScale="100" TextAreaCharPerLine="52" FacingPages="true" />
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ見出し">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>ステージ 1　はじまりの草原</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>1	watashiha uketsukeno tsukueni suwari,kita hitono namaewo kikimasu.</Content>
+				<Br />
+				<Content>2	kaikeino meisaiwo tsukuri,keirino kakarihe watashimashita.</Content>
+				<Br />
+				<Content>3	yoteino kamiwo sakuseishi,heyano shiroi tanani okimasu.</Content>
+				<Br />
+				<Content>4	soumuno kakarino hitoni,atarashii youshiwo watashimashita.</Content>
+				<Br />
+				<Content>5	furui kirokuwo seirishi,hakono nakani irete okimasu.</Content>
+				<Br />
+				<Content>6	oshiraseno naiyouwo naoshi,ashitano asani watashimasu.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ見出し">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>ステージ 2　にごりの森</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>1	denwano youkenwo,kanarazu memoni nokoshite kudasai.</Content>
+				<Br />
+				<Content>2	fuutouni atesakiwo kaki,gogo sanjimadeni dashimasu.</Content>
+				<Br />
+				<Content>3	kaigino jikanto heyawo,zenninnni shirasemashita.</Content>
+				<Br />
+				<Content>4	inkanwo osu maeni,hiduketo kingakuwo kakuninshimasu.</Content>
+				<Br />
+				<Content>5	denwade namaewo kiki,tantouno hitohe tsunagimasu.</Content>
+				<Br />
+				<Content>6	kingakuga chigau baaiha,suguni denwade tsutaemasu.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ見出し">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>ステージ 3　ちび文字の山</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>1	shiryouwo nijuubu kopi-shite,kaigishitsuni hakobimasu.</Content>
+				<Br />
+				<Content>2	seikyuushono goukeikingakuwo,mou ichido tashikamemasu.</Content>
+				<Br />
+				<Content>3	me-runi shiryouwo tenpushite,buchouni okurimashita.</Content>
+				<Br />
+				<Content>4	kittewo hatte,yuubinkyokuno madoguchini dashimashita.</Content>
+				<Br />
+				<Content>5	de-tawo nyuuryokushitara,kanarazu hozonshite kudasai.</Content>
+				<Br />
+				<Content>6	denpyouno hidukewo kakuninshite,nyuuryokuwo hajimemashita.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ見出し">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>ステージ 4　文の洞くつ</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>1	odenwa arigatougozaimasu.soumukadesu.</Content>
+				<Br />
+				<Content>2	tantouno mononi kawarimasunode,omachikudasai.</Content>
+				<Br />
+				<Content>3	osoreirimasuga,onamaewo onegaishimasu.</Content>
+				<Br />
+				<Content>4	moushiwake arimasen.tadaima,sekiwo hazushite imasu.</Content>
+				<Br />
+				<Content>5	kaigiha,gogo nijikara sangaide hajimarimasu.</Content>
+				<Br />
+				<Content>6	kochirano youshini,onamaewo gokinyuukudasai.</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ見出し">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>ステージ 5　魔王の城</Content>
+				<Br />
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/こたえ">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>1	itsumo osewani natte orimasu.yamadadesu.</Content>
+				<Br />
+				<Content>2	tenpuno shiryouwo gokakuninnno ue,gohenshinkudasai.</Content>
+				<Br />
+				<Content>3	seikyuushowo soufushimasunode,gokakuninkudasai.</Content>
+				<Br />
+				<Content>4	kaigino nitteiwo,kakino toori henkoushimasu.</Content>
+				<Br />
+				<Content>5	gochuumonnno shouhinha,ashitano gozennni hassoushimasu.</Content>
+				<Br />
+				<Content>6	otesuudesuga,gohenshinwo onegaiitashimasu.</Content>
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+	<ColorGroup Self="ColorGroup/[Root Color Group]" Name="[Root Color Group]" IsRootColorGroup="true">
+		<ColorGroupSwatch Self="u18ColorGroupSwatch3" SwatchItemRef="Color/Black" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch6" SwatchItemRef="Color/C=0 M=0 Y=100 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch5" SwatchItemRef="Color/C=0 M=100 Y=0 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch4" SwatchItemRef="Color/C=100 M=0 Y=0 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch9" SwatchItemRef="Color/C=100 M=90 Y=10 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch7" SwatchItemRef="Color/C=15 M=100 Y=100 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch8" SwatchItemRef="Color/C=75 M=5 Y=100 K=0" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch0" SwatchItemRef="Swatch/None" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch2" SwatchItemRef="Color/Paper" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatch1" SwatchItemRef="Color/Registration" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatchb" SwatchItemRef="Color/夜空の紺（文字）" />
+		<ColorGroupSwatch Self="u18ColorGroupSwatcha" SwatchItemRef="Color/赤（HP・まちがい）" />
+	</ColorGroup>
+</Document>

@@ -1,0 +1,32 @@
+もじうちクエスト（文章入力の RPGドリル）　作り直し方
+
+■ できあがる もの
+・もじうちクエスト.html …… 遊べる ドリル本体（1ファイル。ダブルクリックで ひらく）
+・もじうちクエスト_ガイドと紙のドリル_印刷用.pdf／_電子版.pdf …… 先生用ガイドと 紙のドリル（A4・16ページ）
+・図版/（Illustrator）、背景/（Photoshop）、画面/（XDの 画面）、InCopy原稿/（校正した 文章と 校正レポート）
+
+■ 内容を 変える ところ
+・打つ ことば・文、ステージの 名前や せつめい …… ゲームデータ.json
+    list は ["お手本", "よみ（ひらがな。ことばの 間に 空白）"] の ならび。よみは ひらがな・「ー」「、」「。」だけで 書く。
+・色・書体 …… デザイン設定.json（webFontKit は Adobe Fonts の ウェブプロジェクトの ID）
+・ローマ字の 打ちかた（どの つづりを 正解に するか）…… build/romaji.js
+・画面の つくり …… build/game_template.html
+・ガイドの 文章 …… ガイド組版_InDesign.jsx（または InCopy で InCopy原稿/*.icml を 直して「反映と書き出し」だけ 実行）
+
+■ 作り直す 順番（ターミナルで この フォルダに 入って 実行）
+  export PATH=~/.local/node/bin:$PATH
+1. 絵と 図解　　osascript run_illustrator.applescript "$PWD/図版作成_Illustrator.jsx"
+2. 背景　　　　osascript run_photoshop.applescript "$PWD/背景作成_Photoshop.jsx"
+3. ドリル本体　node build/build_game.js　→　node build/test_game.js（自動で 全ステージを 打って 確認。結果は build/test_game.txt、画面は プレビュー/）
+4. XD の 画面　bash XDプラグイン/インストール.sh　→　node build/xd_preview.js（画面/*.png と build/xd_check.txt）
+   XD 本体では「プラグイン」→「開発版」→「もじうちクエストの画面を作る」を 実行して、もじうちクエスト.xd の 名前で 保存する。
+5. 紙のドリルの データ　node build/make_drill.js
+6. ガイド　　　bash build/run_book.sh（InDesign 組版 → InCopy 原稿 → InCopy 校正 → 反映・PDF。2分ほど かかる）
+
+■ 気を つける こと
+・第3版の お手本は 事務向けの 文（電話・受付・書類・メール）。第2版の くらしの 文は build/ゲームデータ_第2版.json に ある。
+・第2版から お手本は すべて 20文字前後の 文（5ステージ×20文＝100文）。第1版の ことば入りの データは build/ゲームデータ_第1版.json に のこして ある。
+・ゲームデータ.json の お手本に「変換」「間違」「答え」「出来る」「下さい」「全て」などを 入れると、InCopy の 校正で 書きかわる ため、make_drill.js が 止めて 知らせる。
+・HTML の 書体は Adobe Fonts の ウェブプロジェクトから 読みこむ。インターネットに つながって いない ときは、パソコンの 丸ゴシックで 表示される（遊ぶ ことは できる）。
+・背景は「かんすうクエスト」と 同じ つくりの スクリプトで 作って いる（草原・森・山・洞くつ・城）。
+・ExtendScript（.jsx）では let / const / アロー関数 / 入れ子の 三項演算子を 使わない。

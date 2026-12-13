@@ -1,0 +1,113 @@
+{
+ "note": "色と書体の共通設定（Illustrator・XD・InDesign・HTML が読む）。書体はすべて Adobe Fonts。",
+ "webFontKit": "auy3oup",
+ "color": {
+  "ink": {
+   "hex": "#1f2747",
+   "name": "夜空の紺（文字）"
+  },
+  "navy": {
+   "hex": "#2b3a78",
+   "name": "紺"
+  },
+  "gold": {
+   "hex": "#f2b632",
+   "name": "金"
+  },
+  "red": {
+   "hex": "#e4572e",
+   "name": "赤（HP・まちがい）"
+  },
+  "green": {
+   "hex": "#3fa96b",
+   "name": "緑（せいかい）"
+  },
+  "blue": {
+   "hex": "#3d7dd8",
+   "name": "青"
+  },
+  "purple": {
+   "hex": "#7b4fb3",
+   "name": "紫（魔王）"
+  },
+  "cream": {
+   "hex": "#fff8e7",
+   "name": "クリーム"
+  },
+  "paper": {
+   "hex": "#f4e7c6",
+   "name": "羊皮紙"
+  },
+  "line": {
+   "hex": "#cdb98a",
+   "name": "罫線"
+  },
+  "gray": {
+   "hex": "#8b90a3",
+   "name": "灰"
+  },
+  "sheet": {
+   "hex": "#2e9c8f",
+   "name": "青緑（キーボード）"
+  },
+  "sel": {
+   "hex": "#dcebff",
+   "name": "水色"
+  },
+  "cell": {
+   "hex": "#e9ecf3",
+   "name": "キーの灰"
+  },
+  "white": {
+   "hex": "#ffffff",
+   "name": "白"
+  },
+  "f1": {
+   "hex": "#b58be0",
+   "name": "小ゆび"
+  },
+  "f2": {
+   "hex": "#6fa8ee",
+   "name": "くすりゆび"
+  },
+  "f3": {
+   "hex": "#6cc58c",
+   "name": "中ゆび"
+  },
+  "f4": {
+   "hex": "#f08a6c",
+   "name": "左の 人さしゆび"
+  },
+  "f5": {
+   "hex": "#f4c24e",
+   "name": "右の 人さしゆび"
+  }
+ },
+ "font": {
+  "title": {
+   "family": "DNP 秀英明朝 Pr6",
+   "style": "B",
+   "ps": "DNPShueiMinPr6-B"
+  },
+  "body": {
+   "family": "FOT-UD丸ゴ_ラージ Pr6N",
+   "style": "M",
+   "ps": "UDMarugo_LargePr6N-M"
+  },
+  "bodyB": {
+   "family": "FOT-UD丸ゴ_ラージ Pr6N",
+   "style": "B",
+   "ps": "UDMarugo_LargePr6N-B"
+  },
+  "num": {
+   "family": "Montserrat",
+   "style": "Bold",
+   "ps": "Montserrat-Bold"
+  },
+  "numX": {
+   "family": "Montserrat",
+   "style": "ExtraBold",
+   "ps": "Montserrat-ExtraBold"
+  }
+ }
+}

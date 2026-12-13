@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?aid style="50" type="snippet" readerVersion="6.0" featureSet="257" product="22.0(10)" ?>
+<?aid SnippetType="InCopyInterchange"?>
+<Document DOMVersion="22.0" Self="d">
+	<Color Self="Color/夜空の紺（文字）" Model="Process" Space="RGB" ColorValue="31 39 71" ColorOverride="Normal" ConvertToHsb="false" AlternateSpace="NoAlternateColor" AlternateColorValue="" Name="夜空の紺（文字）" ColorEditable="true" ColorRemovable="true" Visible="true" SwatchCreatorID="7937" SwatchColorGroupReference="u18ColorGroupSwatcha" />
+	<Ink Self="Ink/$ID/Process Cyan" Name="$ID/Process Cyan" Angle="75" ConvertToProcess="false" Frequency="70" NeutralDensity="0.61" PrintInk="true" TrapOrder="1" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Magenta" Name="$ID/Process Magenta" Angle="15" ConvertToProcess="false" Frequency="70" NeutralDensity="0.76" PrintInk="true" TrapOrder="2" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Yellow" Name="$ID/Process Yellow" Angle="0" ConvertToProcess="false" Frequency="70" NeutralDensity="0.16" PrintInk="true" TrapOrder="3" InkType="Normal" />
+	<Ink Self="Ink/$ID/Process Black" Name="$ID/Process Black" Angle="45" ConvertToProcess="false" Frequency="70" NeutralDensity="1.7" PrintInk="true" TrapOrder="4" InkType="Normal" />
+	<FontFamily Self="di3f" Name="小塚明朝 Pr6N">
+		<Font Self="di3fFontn小塚明朝 Pr6N R" FontFamily="小塚明朝 Pr6N" Name="小塚明朝 Pr6N R" PostScriptName="KozMinPr6N-Regular" Status="Installed" FontStyleName="R" FontType="OpenTypeCID" WritingScript="1" FullName="KozMinPr6N-Regular" FullNameNative="小塚明朝 Pr6N R" FontStyleNameNative="R" PlatformName="$ID/" Version="Version 7.001;hotconv 1.0.107;makeotfexe 2.5.65593" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="dia5" Name="Myriad Pro">
+		<Font Self="dia5FontnMyriad Pro Regular" FontFamily="Myriad Pro" Name="Myriad Pro Regular" PostScriptName="MyriadPro-Regular" Status="Installed" FontStyleName="Regular" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro" FullNameNative="Myriad Pro" FontStyleNameNative="Regular" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+		<Font Self="dia5FontnMyriad Pro Italic" FontFamily="Myriad Pro" Name="Myriad Pro Italic" PostScriptName="MyriadPro-It" Status="Installed" FontStyleName="Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Italic" FullNameNative="Myriad Pro Italic" FontStyleNameNative="Italic" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+		<Font Self="dia5FontnMyriad Pro Bold" FontFamily="Myriad Pro" Name="Myriad Pro Bold" PostScriptName="MyriadPro-Bold" Status="Installed" FontStyleName="Bold" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Bold" FullNameNative="Myriad Pro Bold" FontStyleNameNative="Bold" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+		<Font Self="dia5FontnMyriad Pro Bold Italic" FontFamily="Myriad Pro" Name="Myriad Pro Bold Italic" PostScriptName="MyriadPro-BoldIt" Status="Installed" FontStyleName="Bold Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Myriad Pro Bold Italic" FullNameNative="Myriad Pro Bold Italic" FontStyleNameNative="Bold Italic" PlatformName="$ID/" Version="Version 2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="dia6" Name="Minion Pro">
+		<Font Self="dia6FontnMinion Pro Regular" FontFamily="Minion Pro" Name="Minion Pro Regular" PostScriptName="MinionPro-Regular" Status="Installed" FontStyleName="Regular" FontType="OpenTypeCFF" WritingScript="0" FullName="Minion Pro" FullNameNative="Minion Pro" FontStyleNameNative="Regular" PlatformName="$ID/" Version="Version 2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900" TypekitID="$ID/" />
+	</FontFamily>
+	<FontFamily Self="di16c" Name="FOT-UD丸ゴ_ラージ Pr6N">
+		<Font Self="di16cFontnFOT-UD丸ゴ_ラージ Pr6N M" FontFamily="FOT-UD丸ゴ_ラージ Pr6N" Name="FOT-UD丸ゴ_ラージ Pr6N M" PostScriptName="UDMarugo_LargePr6N-M" Status="Installed" FontStyleName="M" FontType="OpenTypeCID" WritingScript="1" FullName="FOT-UDMarugo_Large Pr6N M" FullNameNative="FOT-UD丸ゴ_ラージ Pr6N M" FontStyleNameNative="M" PlatformName="$ID/" Version="Version 2.000 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590" TypekitID="TkD-35676-d9f6ddcac766b98929f1c699c6eb5c1ffb65ffd3" />
+		<Font Self="di16cFontnFOT-UD丸ゴ_ラージ Pr6N B" FontFamily="FOT-UD丸ゴ_ラージ Pr6N" Name="FOT-UD丸ゴ_ラージ Pr6N B" PostScriptName="UDMarugo_LargePr6N-B" Status="Installed" FontStyleName="B" FontType="OpenTypeCID" WritingScript="1" FullName="FOT-UDMarugo_Large Pr6N B" FullNameNative="FOT-UD丸ゴ_ラージ Pr6N B" FontStyleNameNative="B" PlatformName="$ID/" Version="Version 2.001 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590" TypekitID="TkD-51884-b47bd3c681ddf1338067f742b5df66fd45088631" />
+	</FontFamily>
+	<FontFamily Self="di17a" Name="Montserrat">
+		<Font Self="di17aFontnMontserrat Medium" FontFamily="Montserrat" Name="Montserrat Medium" PostScriptName="Montserrat-Medium" Status="Installed" FontStyleName="Medium" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Medium" FullNameNative="Montserrat Medium" FontStyleNameNative="Medium" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37462-30eed621c068f841e140754c39a3476bf56d0f8f" />
+		<Font Self="di17aFontnMontserrat Bold" FontFamily="Montserrat" Name="Montserrat Bold" PostScriptName="Montserrat-Bold" Status="Installed" FontStyleName="Bold" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Bold" FullNameNative="Montserrat Bold" FontStyleNameNative="Bold" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37466-86a8836428eb19b36150c9c52d3da885e0ca5d4f" />
+		<Font Self="di17aFontnMontserrat Bold Italic" FontFamily="Montserrat" Name="Montserrat Bold Italic" PostScriptName="Montserrat-BoldItalic" Status="Installed" FontStyleName="Bold Italic" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Bold Italic" FullNameNative="Montserrat Bold Italic" FontStyleNameNative="Bold Italic" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37467-aeaadccbaed3fa53d597512c84a9299d8df89215" />
+		<Font Self="di17aFontnMontserrat ExtraBold" FontFamily="Montserrat" Name="Montserrat ExtraBold" PostScriptName="Montserrat-ExtraBold" Status="Installed" FontStyleName="ExtraBold" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat ExtraBold" FullNameNative="Montserrat ExtraBold" FontStyleNameNative="ExtraBold" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37469-a6cfebb23e8107bcc912f02b208060e29c98dc04" />
+		<Font Self="di17aFontnMontserrat Black" FontFamily="Montserrat" Name="Montserrat Black" PostScriptName="Montserrat-Black" Status="Installed" FontStyleName="Black" FontType="OpenTypeCFF" WritingScript="0" FullName="Montserrat Black" FullNameNative="Montserrat Black" FontStyleNameNative="Black" PlatformName="$ID/" Version="Version 7.200;PS 007.200;hotconv 1.0.88;makeotf.lib2.5.64775" TypekitID="TkD-37470-e423c581a08d3b94237441707c40632093345fa9" />
+	</FontFamily>
+	<CompositeFont Self="CompositeFont/$ID/[No composite font]" Name="$ID/[No composite font]">
+		<CompositeFontEntry Self="ub2" Name="$ID/Kanji" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="ub3" Name="$ID/Kana" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをんゔゕゖゝゞァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶヷヸヹヺーヽヾ" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="ub4" Name="$ID/Punctuation" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="—―‖‘’“”‥…′″∥、。〈〉《》「」『』【】〔〕〜・！（），．／：；？［］｛｝～" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="ub5" Name="$ID/Symbols" FontStyle="$ID/R" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="¢£§¨¬°±´¶×÷ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωЁАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдежзийклмнопрстуфхцчшщъыьэюяё‐†‡‰※℃Å←↑→↓⇒⇔∀∂∃∇∈∋−√∝∞∠∧∨∩∪∫∬∴∵∽≒≠≡≦≧≪≫⊂⊃⊆⊇⊥⌒■□▲△▼▽◆◇○◎●◯★☆♀♂♪♭♯〃〆〇〒〓゛゜＃＄％＆＊＋－０１２３４５６７８９＜＝＞＠ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ＼＾＿｀ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ｜￠￡￢￣￥" Locked="true" ScaleOption="true" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">小塚明朝 Pr6N</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="ub6" Name="$ID/Alphabetic" FontStyle="$ID/Regular" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters=" !&quot;#$%&amp;&apos;()*+,-./:;&lt;=&gt;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¤¥¦©ª«­®¯²³µ·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿıŒœŠšŸŽžƒˆˇ˘˙˚˛˜˝–‚„•‹›⁄€™∆∏∑≈≤≥◊ﬀﬁﬂﬃﬄﬅﬆ" Locked="true" ScaleOption="false" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">Minion Pro</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+		<CompositeFontEntry Self="ub7" Name="$ID/Numbers" FontStyle="$ID/Regular" RelativeSize="100" HorizontalScale="100" VerticalScale="100" CustomCharacters="0123456789" Locked="true" ScaleOption="false" BaselineShift="0">
+			<Properties>
+				<AppliedFont type="string">Minion Pro</AppliedFont>
+			</Properties>
+		</CompositeFontEntry>
+	</CompositeFont>
+	<KinsokuTable Self="KinsokuTable/$ID/kHardKinsokuName" Name="$ID/kHardKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kSoftKinsokuName" Name="$ID/kSoftKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kKoreanKinsokuName" Name="$ID/kKoreanKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kSimpChineseKinsokuName" Name="$ID/kSimpChineseKinsokuName" />
+	<KinsokuTable Self="KinsokuTable/$ID/kTradChineseKinsokuName" Name="$ID/kTradChineseKinsokuName" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName1" Name="$ID/kMojikumiDefaultName1" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName2" Name="$ID/kMojikumiDefaultName2" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName3" Name="$ID/kMojikumiDefaultName3" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName4" Name="$ID/kMojikumiDefaultName4" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName5" Name="$ID/kMojikumiDefaultName5" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName6" Name="$ID/kMojikumiDefaultName6" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName7" Name="$ID/kMojikumiDefaultName7" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName8" Name="$ID/kMojikumiDefaultName8" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName9" Name="$ID/kMojikumiDefaultName9" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName10" Name="$ID/kMojikumiDefaultName10" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName11" Name="$ID/kMojikumiDefaultName11" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName12" Name="$ID/kMojikumiDefaultName12" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName13" Name="$ID/kMojikumiDefaultName13" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName14" Name="$ID/kMojikumiDefaultName14" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName15" Name="$ID/kMojikumiDefaultName15" />
+	<MojikumiTable Self="MojikumiTable/$ID/kMojikumiDefaultName16" Name="$ID/kMojikumiDefaultName16" />
+	<RootCharacterStyleGroup Self="u87">
+		<CharacterStyle Self="CharacterStyle/$ID/[No character style]" Imported="false" SplitDocument="false" EmitCss="true" StyleUniqueId="$ID/" IncludeClass="true" ExtendedKeyboardShortcut="0 0 0" EpubAriaRole="" Name="$ID/[No character style]" />
+	</RootCharacterStyleGroup>
+	<RootParagraphStyleGroup Self="u86">
+		<ParagraphStyle Self="ParagraphStyle/文" Name="文" Imported="false" NextStyle="ParagraphStyle/文" SplitDocument="false" EmitCss="true" StyleUniqueId="0560cdb5-9187-4987-807e-6f2c620512db" IncludeClass="true" ExtendedKeyboardShortcut="0 0 0" EpubAriaRole="" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" KeyboardShortcut="0 0" FontStyle="B" PointSize="15">
+			<Properties>
+				<BasedOn type="object">ParagraphStyle/基本</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<Leading type="unit">19</Leading>
+			</Properties>
+		</ParagraphStyle>
+		<ParagraphStyle Self="ParagraphStyle/基本" Name="基本" Imported="false" NextStyle="ParagraphStyle/基本" SplitDocument="false" EmitCss="true" StyleUniqueId="6fc1ef27-d078-4123-b3eb-aa4c9a4dd15a" IncludeClass="true" ExtendedKeyboardShortcut="0 0 0" EpubAriaRole="" EmptyNestedStyles="true" EmptyLineStyles="true" EmptyGrepStyles="true" KeyboardShortcut="0 0" FillColor="Color/夜空の紺（文字）" FontStyle="M" PointSize="11" Hyphenation="false" Justification="LeftAlign">
+			<Properties>
+				<BasedOn type="string">$ID/[No paragraph style]</BasedOn>
+				<PreviewColor type="enumeration">Nothing</PreviewColor>
+				<Leading type="unit">18.5</Leading>
+				<AppliedFont type="string">FOT-UD丸ゴ_ラージ Pr6N</AppliedFont>
+			</Properties>
+		</ParagraphStyle>
+	</RootParagraphStyleGroup>
+	<TinDocumentDataObject>
+		<Properties>
+			<GaijiRefMaps><![CDATA[/////wAAAAAAAAAA]]></GaijiRefMaps>
+		</Properties>
+	</TinDocumentDataObject>
+	<CrossReferenceFormat Self="ua7" Name="段落全体とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua7BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua7BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua7BuildingBlock2" BlockType="FullParagraphBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua7BuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua8" Name="段落全体" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua8BuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua8BuildingBlock1" BlockType="FullParagraphBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua8BuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="ua9" Name="段落テキストとページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="ua9BuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua9BuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua9BuildingBlock2" BlockType="ParagraphTextBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="ua9BuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uaa" Name="段落テキスト" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uaaBuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uaaBuildingBlock1" BlockType="ParagraphTextBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uaaBuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uab" Name="段落番号とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uabBuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uabBuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの " AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uabBuildingBlock2" BlockType="ParagraphNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uac" Name="段落番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uacBuildingBlock0" BlockType="ParagraphNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uad" Name="テキストアンカー名とページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uadBuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uadBuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページの「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uadBuildingBlock2" BlockType="BookmarkNameBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uadBuildingBlock3" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uae" Name="テキストアンカー名" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uaeBuildingBlock0" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="「" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uaeBuildingBlock1" BlockType="BookmarkNameBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uaeBuildingBlock2" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText="」" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<CrossReferenceFormat Self="uaf" Name="ページ番号" AppliedCharacterStyle="n">
+		<BuildingBlock Self="uafBuildingBlock0" BlockType="PageNumberBuildingBlock" AppliedCharacterStyle="n" CustomText="$ID/" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+		<BuildingBlock Self="uafBuildingBlock1" BlockType="CustomStringBuildingBlock" AppliedCharacterStyle="n" CustomText=" ページ" AppliedDelimiter="$ID/" IncludeDelimiter="false" />
+	</CrossReferenceFormat>
+	<Story Self="u1166" UserText="true" IsEndnoteStory="false" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="p12_157_請求書の合計金額を、もう一度" AppliedNamedGrid="n" AiGeneratedStory="false" AiModelName="$ID/" AiDigitalSourceType="$ID/" AiFirstParty="false" AiTextContent="$ID/">
+		<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="9.2125984251969" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection" />
+		<MetadataPacketPreference>
+			<Properties>
+				<Contents><![CDATA[<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 10.0-c000 1.000000, 0000/00/00-00:00:00        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpGImg="http://ns.adobe.com/xap/1.0/g/img/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"
+            xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/"
+            xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#">
+         <xmp:CreateDate>2026-12-13T11:27:14+09:00</xmp:CreateDate>
+         <xmp:MetadataDate>2026-12-13T11:27:14+09:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2026-12-13T11:27:14+09:00</xmp:ModifyDate>
+         <xmp:CreatorTool>Adobe InDesign 22.0 (Macintosh)</xmp:CreatorTool>
+         <xmp:Thumbnails>
+            <rdf:Alt>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpGImg:format>JPEG</xmpGImg:format>
+                  <xmpGImg:width>512</xmpGImg:width>
+                  <xmpGImg:height>512</xmpGImg:height>
+                  <xmpGImg:image>/9j/4AAQSkZJRgABAgEASABIAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAASAAAAAEA&#xA;AQBIAAAAAQAB/+4AE0Fkb2JlAGSAAAAAAQUAAklE/9sAhAAKBwcHBwcKBwcKDgkJCQ4RDAsLDBEU&#xA;EBAQEBAUEQ8RERERDxERFxoaGhcRHyEhISEfKy0tLSsyMjIyMjIyMjIyAQsJCQ4MDh8XFx8rIx0j&#xA;KzIrKysrMjIyMjIyMjIyMjIyMjIyMjI+Pj4+PjJAQEBAQEBAQEBAQEBAQEBAQEBAQED/wAARCAAR&#xA;AP8DAREAAhEBAxEB/8QBogAAAAcBAQEBAQAAAAAAAAAABAUDAgYBAAcICQoLAQACAgMBAQEBAQAA&#xA;AAAAAAABAAIDBAUGBwgJCgsQAAIBAwMCBAIGBwMEAgYCcwECAxEEAAUhEjFBUQYTYSJxgRQykaEH&#xA;FbFCI8FS0eEzFmLwJHKC8SVDNFOSorJjc8I1RCeTo7M2F1RkdMPS4ggmgwkKGBmElEVGpLRW01Uo&#xA;GvLj88TU5PRldYWVpbXF1eX1ZnaGlqa2xtbm9jdHV2d3h5ent8fX5/c4SFhoeIiYqLjI2Oj4KTlJ&#xA;WWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+hEAAgIBAgMFBQQFBgQIAwNtAQACEQMEIRIxQQVRE2Ei&#xA;BnGBkTKhsfAUwdHhI0IVUmJy8TMkNEOCFpJTJaJjssIHc9I14kSDF1STCAkKGBkmNkUaJ2R0VTfy&#xA;o7PDKCnT4/OElKS0xNTk9GV1hZWltcXV5fVGVmZ2hpamtsbW5vZHV2d3h5ent8fX5/c4SFhoeIiY&#xA;qLjI2Oj4OUlZaXmJmam5ydnp+So6SlpqeoqaqrrK2ur6/9oADAMBAAIRAxEAPwCV6h+bvl3T7yex&#xA;e1vXltZmhkIjjVSUbgxXlMG7bVA+jLBhJRxI/UvzE0fT52t0try8kRmR/q8JYBlj9cgMSFai77Hp&#xA;v0wDGStoPVPzY8vaXdi0ktr2WqRy+osaqCksazIVEsiN+2OoGEYiV4k3k88+XYY7V5ppVa7jjmWM&#xA;QyO8ayoZV9URI/E8QTTw36b5HgK2htZ/MPy9o86W5ka6dkWd/RKBVhdQ6uGldA5KsCFSpwxxkqSh&#xA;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&#xA;/9k=</xmpGImg:image>
+               </rdf:li>
+            </rdf:Alt>
+         </xmp:Thumbnails>
+         <xmpMM:InstanceID>xmp.iid:38139ff8-f7fe-406a-bc59-3575c9c3ccd3</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:dc0b1e9a-7f06-469c-b262-773bcfc11b7f</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:dc0b1e9a-7f06-469c-b262-773bcfc11b7f</xmpMM:OriginalDocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>created</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:dc0b1e9a-7f06-469c-b262-773bcfc11b7f</stEvt:instanceID>
+                  <stEvt:when>2026-12-13T11:27:14+09:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:38139ff8-f7fe-406a-bc59-3575c9c3ccd3</stEvt:instanceID>
+                  <stEvt:when>2026-12-13T11:27:14+09:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <dc:format>application/x-indesign</dc:format>
+         <dc:title>
+            <rdf:Alt>
+               <rdf:li xml:lang="x-default">p12_157_請求書の合計金額を、もう一度</rdf:li>
+            </rdf:Alt>
+         </dc:title>
+         <xmpTPg:Colorants>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>黒</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>0</xmpG:cyan>
+                  <xmpG:magenta>0</xmpG:magenta>
+                  <xmpG:yellow>0</xmpG:yellow>
+                  <xmpG:black>100</xmpG:black>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>紙色</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>0</xmpG:cyan>
+                  <xmpG:magenta>0</xmpG:magenta>
+                  <xmpG:yellow>0</xmpG:yellow>
+                  <xmpG:black>0</xmpG:black>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <xmpG:swatchName>レジストレーション</xmpG:swatchName>
+                  <xmpG:mode>CMYK</xmpG:mode>
+                  <xmpG:type>Process</xmpG:type>
+                  <xmpG:cyan>100</xmpG:cyan>
+                  <xmpG:magenta>100</xmpG:magenta>
+                  <xmpG:yellow>100</xmpG:yellow>
+                  <xmpG:black>100</xmpG:black>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpTPg:Colorants>
+         <xmpTPg:Fonts>
+            <rdf:Bag>
+               <rdf:li rdf:parseType="Resource">
+                  <stFnt:fontName>UDMarugo_LargePr6N-B</stFnt:fontName>
+                  <stFnt:fontFamily>FOT-UDMarugo_Large Pr6N</stFnt:fontFamily>
+                  <stFnt:fontFace>B</stFnt:fontFace>
+                  <stFnt:fontType>OpenTypeCID</stFnt:fontType>
+                  <stFnt:versionString>UDMarugo_LargePr6N-BVersion 2.001 for Adobe Fonts;PS 1;hotconv 16.6.54;makeotf.lib2.5.65590</stFnt:versionString>
+                  <stFnt:composite>false</stFnt:composite>
+               </rdf:li>
+            </rdf:Bag>
+         </xmpTPg:Fonts>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="r"?>]]></Contents>
+			</Properties>
+		</MetadataPacketPreference>
+		<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+		<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/文">
+			<CharacterStyleRange AppliedCharacterStyle="CharacterStyle/$ID/[No character style]">
+				<Content>請求書の合計金額を、もう一度確かめます。</Content>
+			</CharacterStyleRange>
+		</ParagraphStyleRange>
+	</Story>
+	<ColorGroup Self="ColorGroup/[Root Color Group]" Name="[Root Color Group]" IsRootColorGroup="true">
+		<ColorGroupSwatch Self="u18ColorGroupSwatcha" SwatchItemRef="Color/夜空の紺（文字）" />
+	</ColorGroup>
+</Document>

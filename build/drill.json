@@ -1,0 +1,699 @@
+{
+ "stages": [
+  {
+   "id": 1,
+   "name": "はじまりの草原",
+   "enemy": "モジムシ",
+   "img": "enemy1",
+   "kind": "text",
+   "theme": "にごる音や 小さい 文字の ない 文",
+   "rule": "ローマ字は「子音 ＋ 母音」。か ＝ k ＋ a",
+   "list": [
+    {
+     "t": "私は受付の机に座り、来た人の名前を聞きます。",
+     "k": "わたしは うけつけの つくえに すわり、きた ひとの なまえを ききます。",
+     "r": "watashiha uketsukeno tsukueni suwari,kita hitono namaewo kikimasu."
+    },
+    {
+     "t": "会計の明細を作り、経理の係へ渡しました。",
+     "k": "かいけいの めいさいを つくり、けいりの かかりへ わたしました。",
+     "r": "kaikeino meisaiwo tsukuri,keirino kakarihe watashimashita."
+    },
+    {
+     "t": "予定の紙を作成し、部屋の白い棚に置きます。",
+     "k": "よていの かみを さくせいし、へやの しろい たなに おきます。",
+     "r": "yoteino kamiwo sakuseishi,heyano shiroi tanani okimasu."
+    },
+    {
+     "t": "総務の係の人に、新しい用紙を渡しました。",
+     "k": "そうむの かかりの ひとに、あたらしい ようしを わたしました。",
+     "r": "soumuno kakarino hitoni,atarashii youshiwo watashimashita."
+    },
+    {
+     "t": "古い記録を整理し、箱の中に入れておきます。",
+     "k": "ふるい きろくを せいりし、はこの なかに いれて おきます。",
+     "r": "furui kirokuwo seirishi,hakono nakani irete okimasu."
+    },
+    {
+     "t": "お知らせの内容を直し、明日の朝に渡します。",
+     "k": "おしらせの ないようを なおし、あしたの あさに わたします。",
+     "r": "oshiraseno naiyouwo naoshi,ashitano asani watashimasu."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "にごりの森",
+   "enemy": "テンテンガエル",
+   "img": "enemy2",
+   "kind": "text",
+   "theme": "にごる音（が・ざ・だ・ば）、ぱ行、「ん」の ある 文",
+   "rule": "が ＝ ga、ざ ＝ za、だ ＝ da、ば ＝ ba、ぱ ＝ pa。「ん」は nn",
+   "list": [
+    {
+     "t": "電話の用件を、必ずメモに残してください。",
+     "k": "でんわの ようけんを、かならず めもに のこして ください。",
+     "r": "denwano youkenwo,kanarazu memoni nokoshite kudasai."
+    },
+    {
+     "t": "封筒に宛先を書き、午後三時までに出します。",
+     "k": "ふうとうに あてさきを かき、ごご さんじまでに だします。",
+     "r": "fuutouni atesakiwo kaki,gogo sanjimadeni dashimasu."
+    },
+    {
+     "t": "会議の時間と部屋を、全員に知らせました。",
+     "k": "かいぎの じかんと へやを、ぜんいんに しらせました。",
+     "r": "kaigino jikanto heyawo,zenninnni shirasemashita."
+    },
+    {
+     "t": "印鑑を押す前に、日付と金額を確認します。",
+     "k": "いんかんを おす まえに、ひづけと きんがくを かくにんします。",
+     "r": "inkanwo osu maeni,hiduketo kingakuwo kakuninshimasu."
+    },
+    {
+     "t": "電話で名前を聞き、担当の人へつなぎます。",
+     "k": "でんわで なまえを きき、たんとうの ひとへ つなぎます。",
+     "r": "denwade namaewo kiki,tantouno hitohe tsunagimasu."
+    },
+    {
+     "t": "金額が違う場合は、すぐに電話で伝えます。",
+     "k": "きんがくが ちがう ばあいは、すぐに でんわで つたえます。",
+     "r": "kingakuga chigau baaiha,suguni denwade tsutaemasu."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "ちび文字の山",
+   "enemy": "チビキノコ",
+   "img": "enemy3",
+   "kind": "text",
+   "theme": "小さい「っ」「ゃ・ゅ・ょ」や、のばす音「ー」の ある 文",
+   "rule": "「っ」は つぎの 子音を 2回。きって ＝ kitte。きゃ ＝ kya。「ー」は −（マイナス）の キー",
+   "list": [
+    {
+     "t": "資料を二十部コピーして、会議室に運びます。",
+     "k": "しりょうを にじゅうぶ こぴーして、かいぎしつに はこびます。",
+     "r": "shiryouwo nijuubu kopi-shite,kaigishitsuni hakobimasu."
+    },
+    {
+     "t": "請求書の合計金額を、もう一度確かめます。",
+     "k": "せいきゅうしょの ごうけいきんがくを、もう いちど たしかめます。",
+     "r": "seikyuushono goukeikingakuwo,mou ichido tashikamemasu."
+    },
+    {
+     "t": "メールに資料を添付して、部長に送りました。",
+     "k": "めーるに しりょうを てんぷして、ぶちょうに おくりました。",
+     "r": "me-runi shiryouwo tenpushite,buchouni okurimashita."
+    },
+    {
+     "t": "切手を貼って、郵便局の窓口に出しました。",
+     "k": "きってを はって、ゆうびんきょくの まどぐちに だしました。",
+     "r": "kittewo hatte,yuubinkyokuno madoguchini dashimashita."
+    },
+    {
+     "t": "データを入力したら、必ず保存してください。",
+     "k": "でーたを にゅうりょくしたら、かならず ほぞんして ください。",
+     "r": "de-tawo nyuuryokushitara,kanarazu hozonshite kudasai."
+    },
+    {
+     "t": "伝票の日付を確認して、入力を始めました。",
+     "k": "でんぴょうの ひづけを かくにんして、にゅうりょくを はじめました。",
+     "r": "denpyouno hidukewo kakuninshite,nyuuryokuwo hajimemashita."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "文の洞くつ",
+   "enemy": "ブンブック",
+   "img": "enemy4",
+   "kind": "text",
+   "theme": "電話や 受付で つかう 文を 打とう",
+   "rule": "「、」は , の キー、「。」は . の キー。文の おわりの「。」まで 打つ",
+   "list": [
+    {
+     "t": "お電話ありがとうございます。総務課です。",
+     "k": "おでんわ ありがとうございます。そうむかです。",
+     "r": "odenwa arigatougozaimasu.soumukadesu."
+    },
+    {
+     "t": "担当の者に代わりますので、お待ちください。",
+     "k": "たんとうの ものに かわりますので、おまちください。",
+     "r": "tantouno mononi kawarimasunode,omachikudasai."
+    },
+    {
+     "t": "恐れ入りますが、お名前をお願いします。",
+     "k": "おそれいりますが、おなまえを おねがいします。",
+     "r": "osoreirimasuga,onamaewo onegaishimasu."
+    },
+    {
+     "t": "申し訳ありません。ただ今、席を外しています。",
+     "k": "もうしわけ ありません。ただいま、せきを はずして います。",
+     "r": "moushiwake arimasen.tadaima,sekiwo hazushite imasu."
+    },
+    {
+     "t": "会議は、午後二時から三階で始まります。",
+     "k": "かいぎは、ごご にじから さんがいで はじまります。",
+     "r": "kaigiha,gogo nijikara sangaide hajimarimasu."
+    },
+    {
+     "t": "こちらの用紙に、お名前をご記入ください。",
+     "k": "こちらの ようしに、おなまえを ごきにゅうください。",
+     "r": "kochirano youshini,onamaewo gokinyuukudasai."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "魔王の城",
+   "enemy": "魔王キーボー",
+   "img": "enemy5",
+   "kind": "text",
+   "theme": "メールや 書類で つかう 文を 打とう",
+   "rule": "あわてず、1文字ずつ。まちがえたら 指を ホームポジションに もどす",
+   "list": [
+    {
+     "t": "いつもお世話になっております。山田です。",
+     "k": "いつも おせわに なって おります。やまだです。",
+     "r": "itsumo osewani natte orimasu.yamadadesu."
+    },
+    {
+     "t": "添付の資料をご確認の上、ご返信ください。",
+     "k": "てんぷの しりょうを ごかくにんの うえ、ごへんしんください。",
+     "r": "tenpuno shiryouwo gokakuninnno ue,gohenshinkudasai."
+    },
+    {
+     "t": "請求書を送付しますので、ご確認ください。",
+     "k": "せいきゅうしょを そうふしますので、ごかくにんください。",
+     "r": "seikyuushowo soufushimasunode,gokakuninkudasai."
+    },
+    {
+     "t": "会議の日程を、下記のとおり変更します。",
+     "k": "かいぎの にっていを、かきの とおり へんこうします。",
+     "r": "kaigino nitteiwo,kakino toori henkoushimasu."
+    },
+    {
+     "t": "ご注文の商品は、明日の午前に発送します。",
+     "k": "ごちゅうもんの しょうひんは、あしたの ごぜんに はっそうします。",
+     "r": "gochuumonnno shouhinha,ashitano gozennni hassoushimasu."
+    },
+    {
+     "t": "お手数ですが、ご返信をお願いいたします。",
+     "k": "おてすうですが、ごへんしんを おねがいいたします。",
+     "r": "otesuudesuga,gohenshinwo onegaiitashimasu."
+    }
+   ]
+  }
+ ],
+ "roma": {
+  "main": [
+   [
+    [
+     "あ",
+     "a"
+    ],
+    [
+     "い",
+     "i"
+    ],
+    [
+     "う",
+     "u"
+    ],
+    [
+     "え",
+     "e"
+    ],
+    [
+     "お",
+     "o"
+    ]
+   ],
+   [
+    [
+     "か",
+     "ka"
+    ],
+    [
+     "き",
+     "ki"
+    ],
+    [
+     "く",
+     "ku"
+    ],
+    [
+     "け",
+     "ke"
+    ],
+    [
+     "こ",
+     "ko"
+    ]
+   ],
+   [
+    [
+     "さ",
+     "sa"
+    ],
+    [
+     "し",
+     "shi・si"
+    ],
+    [
+     "す",
+     "su"
+    ],
+    [
+     "せ",
+     "se"
+    ],
+    [
+     "そ",
+     "so"
+    ]
+   ],
+   [
+    [
+     "た",
+     "ta"
+    ],
+    [
+     "ち",
+     "chi・ti"
+    ],
+    [
+     "つ",
+     "tsu・tu"
+    ],
+    [
+     "て",
+     "te"
+    ],
+    [
+     "と",
+     "to"
+    ]
+   ],
+   [
+    [
+     "な",
+     "na"
+    ],
+    [
+     "に",
+     "ni"
+    ],
+    [
+     "ぬ",
+     "nu"
+    ],
+    [
+     "ね",
+     "ne"
+    ],
+    [
+     "の",
+     "no"
+    ]
+   ],
+   [
+    [
+     "は",
+     "ha"
+    ],
+    [
+     "ひ",
+     "hi"
+    ],
+    [
+     "ふ",
+     "fu・hu"
+    ],
+    [
+     "へ",
+     "he"
+    ],
+    [
+     "ほ",
+     "ho"
+    ]
+   ],
+   [
+    [
+     "ま",
+     "ma"
+    ],
+    [
+     "み",
+     "mi"
+    ],
+    [
+     "む",
+     "mu"
+    ],
+    [
+     "め",
+     "me"
+    ],
+    [
+     "も",
+     "mo"
+    ]
+   ],
+   [
+    [
+     "や",
+     "ya"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "ゆ",
+     "yu"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "よ",
+     "yo"
+    ]
+   ],
+   [
+    [
+     "ら",
+     "ra"
+    ],
+    [
+     "り",
+     "ri"
+    ],
+    [
+     "る",
+     "ru"
+    ],
+    [
+     "れ",
+     "re"
+    ],
+    [
+     "ろ",
+     "ro"
+    ]
+   ],
+   [
+    [
+     "わ",
+     "wa"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "を",
+     "wo"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "ん",
+     "nn"
+    ]
+   ],
+   [
+    [
+     "が",
+     "ga"
+    ],
+    [
+     "ぎ",
+     "gi"
+    ],
+    [
+     "ぐ",
+     "gu"
+    ],
+    [
+     "げ",
+     "ge"
+    ],
+    [
+     "ご",
+     "go"
+    ]
+   ],
+   [
+    [
+     "ざ",
+     "za"
+    ],
+    [
+     "じ",
+     "ji・zi"
+    ],
+    [
+     "ず",
+     "zu"
+    ],
+    [
+     "ぜ",
+     "ze"
+    ],
+    [
+     "ぞ",
+     "zo"
+    ]
+   ],
+   [
+    [
+     "だ",
+     "da"
+    ],
+    [
+     "ぢ",
+     "di"
+    ],
+    [
+     "づ",
+     "du"
+    ],
+    [
+     "で",
+     "de"
+    ],
+    [
+     "ど",
+     "do"
+    ]
+   ],
+   [
+    [
+     "ば",
+     "ba"
+    ],
+    [
+     "び",
+     "bi"
+    ],
+    [
+     "ぶ",
+     "bu"
+    ],
+    [
+     "べ",
+     "be"
+    ],
+    [
+     "ぼ",
+     "bo"
+    ]
+   ],
+   [
+    [
+     "ぱ",
+     "pa"
+    ],
+    [
+     "ぴ",
+     "pi"
+    ],
+    [
+     "ぷ",
+     "pu"
+    ],
+    [
+     "ぺ",
+     "pe"
+    ],
+    [
+     "ぽ",
+     "po"
+    ]
+   ]
+  ],
+  "you": [
+   [
+    [
+     "きゃ",
+     "kya"
+    ],
+    [
+     "きゅ",
+     "kyu"
+    ],
+    [
+     "きょ",
+     "kyo"
+    ]
+   ],
+   [
+    [
+     "しゃ",
+     "sha・sya"
+    ],
+    [
+     "しゅ",
+     "shu・syu"
+    ],
+    [
+     "しょ",
+     "sho・syo"
+    ]
+   ],
+   [
+    [
+     "ちゃ",
+     "cha・tya"
+    ],
+    [
+     "ちゅ",
+     "chu・tyu"
+    ],
+    [
+     "ちょ",
+     "cho・tyo"
+    ]
+   ],
+   [
+    [
+     "にゃ",
+     "nya"
+    ],
+    [
+     "にゅ",
+     "nyu"
+    ],
+    [
+     "にょ",
+     "nyo"
+    ]
+   ],
+   [
+    [
+     "ひゃ",
+     "hya"
+    ],
+    [
+     "ひゅ",
+     "hyu"
+    ],
+    [
+     "ひょ",
+     "hyo"
+    ]
+   ],
+   [
+    [
+     "みゃ",
+     "mya"
+    ],
+    [
+     "みゅ",
+     "myu"
+    ],
+    [
+     "みょ",
+     "myo"
+    ]
+   ],
+   [
+    [
+     "りゃ",
+     "rya"
+    ],
+    [
+     "りゅ",
+     "ryu"
+    ],
+    [
+     "りょ",
+     "ryo"
+    ]
+   ],
+   [
+    [
+     "ぎゃ",
+     "gya"
+    ],
+    [
+     "ぎゅ",
+     "gyu"
+    ],
+    [
+     "ぎょ",
+     "gyo"
+    ]
+   ],
+   [
+    [
+     "じゃ",
+     "ja・zya"
+    ],
+    [
+     "じゅ",
+     "ju・zyu"
+    ],
+    [
+     "じょ",
+     "jo・zyo"
+    ]
+   ],
+   [
+    [
+     "びゃ",
+     "bya"
+    ],
+    [
+     "びゅ",
+     "byu"
+    ],
+    [
+     "びょ",
+     "byo"
+    ]
+   ],
+   [
+    [
+     "ぴゃ",
+     "pya"
+    ],
+    [
+     "ぴゅ",
+     "pyu"
+    ],
+    [
+     "ぴょ",
+     "pyo"
+    ]
+   ]
+  ]
+ }
+}

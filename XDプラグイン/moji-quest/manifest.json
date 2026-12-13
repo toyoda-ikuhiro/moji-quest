@@ -1,0 +1,21 @@
+{
+ "id": "mojiquest01",
+ "name": "もじうちクエスト 画面構成",
+ "version": "1.0.0",
+ "host": {
+  "app": "XD",
+  "minVersion": "36.0"
+ },
+ "uiEntryPoints": [
+  {
+   "type": "menu",
+   "label": "もじうちクエストの画面を作る",
+   "commandId": "buildAll"
+  },
+  {
+   "type": "menu",
+   "label": "画面をPNGで書き出す",
+   "commandId": "exportAll"
+  }
+ ]
+}

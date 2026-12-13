@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>もじうちクエスト　キーボードで 文を 打って まものを たおせ！</title>
+<style>
+/* 書体は Adobe Fonts（ウェブキットから 読みこむ。インターネットに つながらないときは 丸ゴシックで 代用） */
+:root { /*__COLORS__*/ }
+body, button, table { line-height: 1.25; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #0d1128; font-family: "fot-udmarugo-large-pr6n", "Hiragino Maru Gothic ProN", "BIZ UDGothic", "Yu Gothic", sans-serif; font-weight: 500; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; user-select: none; -webkit-user-select: none; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px; transform-origin: 0 0; overflow: hidden; background: #1f2747; border-radius: 10px; }
+.screen { position: absolute; inset: 0; display: none; background-size: cover; background-position: center; }
+.screen.on { display: block; }
+button { font-family: inherit; font-weight: 700; cursor: pointer; border: none; color: inherit; }
+button:focus-visible { outline: 5px solid #fff; outline-offset: 3px; }
+.num { font-family: "montserrat", "fot-udmarugo-large-pr6n", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", sans-serif; font-weight: 800; }
+.btn { background: var(--gold); color: var(--ink); font-size: 30px; padding: 14px 34px; border-radius: 18px; border: 4px solid var(--ink); box-shadow: 0 7px 0 var(--ink); transition: transform .06s, box-shadow .06s; }
+.btn:active { transform: translateY(5px); box-shadow: 0 2px 0 var(--ink); }
+.btn.red { background: var(--red); color: #fff; } .btn.white { background: #fff; } .btn.green { background: var(--green); color: #fff; } .btn.small { font-size: 22px; padding: 9px 20px; border-radius: 14px; box-shadow: 0 5px 0 var(--ink); border-width: 3px; }
+.win { background: rgba(20, 26, 60, .93); border: 5px solid #fff; border-radius: 18px; color: #fff; box-shadow: 0 0 0 4px var(--ink), 0 10px 24px rgba(0,0,0,.35); }
+.card { background: var(--cream); border: 4px solid var(--ink); border-radius: 20px; box-shadow: 0 8px 0 rgba(20,26,60,.35); }
+.topbar { position: absolute; left: 0; top: 0; right: 0; height: 70px; display: flex; align-items: center; gap: 14px; padding: 0 18px; }
+.topbar .ttl { color: #fff; font-size: 30px; font-weight: 700; text-shadow: 0 3px 0 var(--ink), 0 0 10px rgba(0,0,0,.6); flex: 1; }
+.tgl { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 3px solid var(--ink); border-radius: 14px; padding: 7px 14px; font-size: 20px; box-shadow: 0 4px 0 var(--ink); }
+.tgl img { width: 30px; height: 30px; } .tgl.off { background: #cfd3e0; color: #666b80; }
+
+/* ---------- タイトル ---------- */
+#title .logo { position: absolute; left: 60px; top: 30px; width: 860px; filter: drop-shadow(0 8px 0 rgba(0,0,0,.25)); }
+#title .cast { position: absolute; left: 0; right: 0; top: 300px; height: 250px; }
+#title .cast img { position: absolute; bottom: 0; filter: drop-shadow(0 6px 4px rgba(0,0,0,.35)); }
+#title .menu { position: absolute; left: 0; right: 0; bottom: 34px; display: flex; justify-content: center; gap: 26px; align-items: center; }
+#title .now { position: absolute; right: 22px; top: 22px; background: rgba(20,26,60,.85); color: #fff; border: 3px solid #fff; border-radius: 14px; padding: 8px 14px; font-size: 19px; line-height: 1.5; text-align: left; }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+.bob { animation: bob 2.4s ease-in-out infinite; }
+
+/* ---------- 地図 ---------- */
+#map svg.path { position: absolute; inset: 0; }
+.node { position: absolute; width: 190px; margin-left: -95px; margin-top: -84px; text-align: center; background: none; }
+.node .pic { width: 138px; height: 138px; margin: 0 auto; border-radius: 50%; background: #fff; border: 6px solid var(--ink); box-shadow: 0 8px 0 rgba(20,26,60,.4); display: flex; align-items: center; justify-content: center; position: relative; transition: transform .1s; }
+.node:not(.lock):hover .pic, .node:not(.lock):active .pic { transform: scale(1.07); }
+.node .pic img.en { width: 112px; height: 112px; }
+.node .no { position: absolute; left: -12px; top: -12px; width: 50px; height: 50px; border-radius: 50%; background: var(--red); color: #fff; font-size: 28px; line-height: 44px; border: 4px solid var(--ink); }
+.node .nm { display: inline-block; margin-top: 8px; background: var(--ink); color: #fff; border-radius: 12px; padding: 5px 12px; font-size: 21px; white-space: nowrap; }
+.node .st { margin-top: 4px; height: 34px; } .node .st img { width: 32px; height: 32px; margin: 0 1px; }
+.node.lock .pic { background: #cfd3e0; } .node.lock .pic img.en { filter: brightness(0) opacity(.25); } .node.lock .lk { position: absolute; width: 70px; height: 70px; }
+.node.clear .pic { border-color: var(--green); } .node.next .pic { border-color: var(--red); animation: bob 1.6s ease-in-out infinite; }
+#map .guide { position: absolute; left: 24px; bottom: 20px; width: 560px; padding: 14px 20px; font-size: 22px; line-height: 1.5; display: flex; gap: 14px; align-items: center; }
+#map .guide img { width: 84px; height: 84px; }
+
+
+/* ---------- たたかい ---------- */
+.plate { position: absolute; background: rgba(20,26,60,.9); color: #fff; border: 4px solid #fff; border-radius: 14px; padding: 8px 14px; font-size: 22px; font-weight: 700; box-shadow: 0 0 0 3px var(--ink); }
+#heroImg { position: absolute; left: 34px; top: 82px; width: 214px; filter: drop-shadow(0 8px 5px rgba(0,0,0,.35)); }
+#enemyImg { position: absolute; left: 1036px; top: 70px; width: 226px; filter: drop-shadow(0 10px 6px rgba(0,0,0,.4)); }
+#heroPlate { left: 256px; top: 92px; } #heroPlate .hearts img { width: 36px; height: 36px; margin-right: 2px; vertical-align: middle; }
+#enemyPlate { left: 620px; top: 92px; width: 404px; }
+.hpbar { height: 22px; background: #3a4170; border-radius: 11px; margin-top: 6px; overflow: hidden; border: 2px solid #fff; }
+.hpbar i { display: block; height: 100%; background: linear-gradient(#ff8a5c, var(--red)); width: 100%; transition: width .5s; }
+#gauge { position: absolute; left: 620px; top: 190px; width: 404px; background: rgba(255,255,255,.92); border: 3px solid var(--ink); border-radius: 12px; padding: 5px 12px; font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+#gauge b { display: inline-block; vertical-align: middle; margin: 0 2px; width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--ink); background: #fff; } #gauge b.on { background: var(--red); }
+#gauge .tb { flex: 1; height: 14px; background: #cfd3e0; border-radius: 7px; overflow: hidden; display: none; } #gauge .tb i { display: block; height: 100%; width: 100%; background: var(--sheet); } #battle.timer #gauge .tb { display: block; }
+#stat { position: absolute; left: 256px; top: 168px; background: rgba(255,255,255,.92); border: 3px solid var(--ink); border-radius: 12px; padding: 5px 12px; font-size: 18px; font-weight: 700; }
+#stat .num { font-size: 22px; color: var(--red); margin: 0 2px; }
+#fx { position: absolute; left: 1036px; top: 70px; width: 226px; height: 226px; pointer-events: none; }
+#fx .slash { position: absolute; left: 0; top: 104px; width: 226px; height: 14px; background: #fff; border-radius: 7px; transform: rotate(-38deg) scaleX(0); box-shadow: 0 0 22px 8px #ffe98a; }
+#fx .dmg { position: absolute; left: 70px; top: 60px; font-size: 70px; color: #fff; -webkit-text-stroke: 5px var(--red); paint-order: stroke fill; opacity: 0; }
+@keyframes slash { 0% { transform: rotate(-38deg) scaleX(0); opacity: 1; } 40% { transform: rotate(-38deg) scaleX(1); opacity: 1; } 100% { transform: rotate(-38deg) scaleX(1.1); opacity: 0; } }
+@keyframes dmg { 0% { transform: translateY(20px); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-70px); opacity: 0; } }
+@keyframes lunge { 0%,100% { transform: translateX(0); } 40% { transform: translateX(420px) rotate(8deg); } }
+@keyframes lungeE { 0%,100% { transform: translateX(0); } 40% { transform: translateX(-420px) rotate(-8deg); } }
+@keyframes shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-16px); } 40% { transform: translateX(14px); } 60% { transform: translateX(-10px); } 80% { transform: translateX(8px); } }
+@keyframes hurt { 0%,100% { filter: none; } 30%,70% { filter: brightness(2.2) saturate(.2); } }
+@keyframes fall { to { transform: translateY(60px) scale(.6) rotate(18deg); opacity: 0; } }
+@keyframes pop { 0% { transform: scale(.3); opacity: 0; } 60% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+.a-lunge { animation: lunge .4s; } .a-lungeE { animation: lungeE .45s; } .a-shake { animation: shake .45s; } .a-hurt { animation: hurt .45s, shake .45s; } .a-fall { animation: fall .9s forwards; }
+#fx.go .slash { animation: slash .4s .12s both; } #fx.go .dmg { animation: dmg .8s .15s both; }
+#flash { position: absolute; inset: 0; background: var(--red); opacity: 0; pointer-events: none; } #flash.go { animation: flashR .45s; } @keyframes flashR { 30% { opacity: .35; } }
+#judge { position: absolute; left: 256px; width: 770px; top: 214px; text-align: center; font-size: 64px; font-weight: 700; color: #fff; -webkit-text-stroke: 10px var(--ink); paint-order: stroke fill; pointer-events: none; opacity: 0; }
+#judge.ok { color: #ffe14d; } #judge.ng { color: #d7dcff; } #judge.go { animation: pop .3s both; opacity: 1; }
+/* 打つ 文の まど */
+#msg { position: absolute; left: 20px; top: 290px; width: 1240px; height: 190px; padding: 6px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+#msg .qno { position: absolute; right: 16px; top: -22px; background: var(--gold); color: var(--ink); border: 4px solid var(--ink); border-radius: 14px; padding: 2px 16px; font-size: 22px; font-weight: 700; }
+#msg .say { font-size: 31px; font-weight: 700; line-height: 1.5; } #msg .say small { display: block; font-size: 25px; color: #ffe98a; font-weight: 500; }
+#tT { font-size: 42px; font-weight: 700; line-height: 1.25; white-space: nowrap; } #tT .okc { color: #7dffa0; } #tT .bad { background: var(--red); border-radius: 6px; }
+#tK { font-size: 26px; line-height: 1.3; margin-top: 2px; white-space: pre; color: #cfd6ff; } #tK .done { color: var(--gold); } #tK .now { color: #fff; border-bottom: 4px solid var(--gold); }
+#tR { font-size: 34px; line-height: 1.25; margin-top: 4px; white-space: pre; letter-spacing: 1px; color: #9aa3d0; height: 48px; } #tR .done { color: #7dffa0; } #tR .nx { background: var(--gold); color: var(--ink); border-radius: 7px; padding: 0 5px; margin: 0 1px; }
+#battle.noguide #tR .rest, #battle.noguide #tR .nx { visibility: hidden; }
+#tNote { font-size: 19px; color: #ffe98a; margin-top: 0; height: 24px; }
+/* キーボードと 手 */
+#kb { position: absolute; left: 300px; top: 488px; width: 680px; height: 212px; }
+#kb .k { position: absolute; width: 54px; height: 48px; border: 3px solid var(--ink); border-radius: 10px; box-shadow: 0 4px 0 var(--ink); display: flex; align-items: center; justify-content: center; font-size: 25px; color: var(--ink); background: #fff; }
+#kb .k.f1 { background: #e6d6f7; } #kb .k.f2 { background: #d3e5fb; } #kb .k.f3 { background: #d2efdc; } #kb .k.f4 { background: #fbdcd2; } #kb .k.f5 { background: #fcefc9; }
+#kb .k.home::after { content: ""; position: absolute; bottom: 5px; width: 18px; height: 4px; border-radius: 2px; background: var(--ink); }
+#kb .k.next.f1 { background: var(--f1); } #kb .k.next.f2 { background: var(--f2); } #kb .k.next.f3 { background: var(--f3); } #kb .k.next.f4 { background: var(--f4); } #kb .k.next.f5 { background: var(--f5); }
+#kb .k.next { outline: 5px solid #fff; outline-offset: 0; transform: translateY(-4px) scale(1.12); box-shadow: 0 8px 0 var(--ink), 0 0 18px 6px #fff; z-index: 2; }
+#kb .k.down { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); } #kb .k.err { background: var(--red) !important; color: #fff; }
+.hand { position: absolute; top: 496px; width: 200px; height: 200px; } .hand img { width: 100%; }
+.hand i { position: absolute; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; border: 6px solid var(--red); box-shadow: 0 0 0 4px #fff; display: none; animation: bob 1s ease-in-out infinite; }
+#handL { left: 62px; } #handR { left: 1018px; }
+.hlab { position: absolute; top: 478px; width: 240px; text-align: center; font-size: 19px; font-weight: 700; color: #fff; text-shadow: 0 2px 0 var(--ink), 0 0 8px rgba(0,0,0,.8); } #hlabL { left: 42px; } #hlabR { left: 998px; }
+#battle.noguide .k.next { outline: none; transform: none; box-shadow: 0 4px 0 var(--ink); } #battle.noguide .hand i { display: none !important; }
+/* へんかんモード */
+#hbox { position: absolute; left: 150px; top: 500px; width: 980px; padding: 18px 22px; display: none; flex-direction: column; gap: 12px; align-items: center; }
+#hbox .r { display: flex; gap: 14px; width: 100%; } #hin { flex: 1; font: 700 28px "fot-udmarugo-large-pr6n", "Hiragino Maru Gothic ProN", sans-serif; padding: 10px 16px; border: 4px solid var(--ink); border-radius: 14px; user-select: text; -webkit-user-select: text; min-width: 0; }
+#hin:focus { outline: 5px solid var(--gold); } #hbox p { font-size: 21px; line-height: 1.4; }
+#battle.henkan #kb, #battle.henkan .hand, #battle.henkan .hlab, #battle.henkan #tR { display: none; } #battle.henkan.q #hbox { display: flex; }
+#battle:not(.q) #kb, #battle:not(.q) .hand, #battle:not(.q) .hlab, #battle:not(.q) #gauge, #battle:not(.q) #stat { display: none; }
+#intro { position: absolute; left: 150px; top: 486px; width: 980px; height: 216px; padding: 14px 18px; display: none; gap: 18px; align-items: stretch; }
+#battle.intro #intro { display: flex; } #intro .zuthumb { height: 100%; border-radius: 10px; border: 3px solid var(--line); background: #fff; cursor: pointer; }
+#intro .c { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.rule { background: #fff; border: 3px solid var(--line); border-radius: 14px; padding: 7px 12px; font-size: 19px; line-height: 1.4; }
+.rule b { display: block; color: var(--red); font-size: 16px; } .rule.big { font-weight: 700; color: var(--navy); }
+.grow { flex: 1; }
+.tools { margin-left: auto; display: flex; gap: 10px; }
+/* ---------- 重ねて出す画面 ---------- */
+.modal { position: absolute; inset: 0; background: rgba(13,17,40,.72); display: none; align-items: center; justify-content: center; z-index: 20; }
+.modal.on { display: flex; }
+.modal .box { width: 980px; max-height: 680px; padding: 24px 30px; text-align: center; overflow: auto; }
+.modal h2 { font-size: 34px; color: var(--navy); margin-bottom: 12px; }
+.modal p { font-size: 25px; line-height: 1.6; margin: 10px 0; }
+#hintImg { width: 700px; border-radius: 12px; } #hintTtl { font-size: 28px; } #hint p { font-size: 23px; margin: 6px 0 10px; }
+.how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 14px 0 18px; text-align: left; }
+.how div { background: #fff; border: 3px solid var(--line); border-radius: 16px; padding: 14px; font-size: 22px; line-height: 1.5; }
+.how div b { display: inline-block; background: var(--red); color: #fff; border-radius: 50%; width: 40px; height: 40px; line-height: 40px; text-align: center; font-size: 22px; margin-right: 8px; }
+.how img { display: block; height: 96px; margin: 0 auto 8px; }
+#result .box { width: 820px; } #result .big { font-size: 46px; color: var(--navy); font-weight: 700; margin: 6px 0; }
+#result .stars img { width: 104px; height: 104px; margin: 4px 6px; } #result .stars img.got { animation: pop .4s both; }
+#result .sum { display: flex; justify-content: center; gap: 18px; margin: 12px 0 20px; }
+#result .sum div { background: #fff; border: 3px solid var(--line); border-radius: 16px; padding: 10px 22px; font-size: 22px; } #result .sum b { display: block; font-size: 40px; color: var(--red); }
+#result .row, .row { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+#result img.who { height: 150px; }
+table.rec { width: 100%; border-collapse: collapse; font-size: 23px; margin: 10px 0 16px; background: #fff; border-radius: 12px; overflow: hidden; }
+table.rec th { background: var(--navy); color: #fff; padding: 9px; font-size: 20px; } table.rec td { padding: 8px 10px; border-bottom: 2px solid var(--line); }
+table.rec td img { width: 30px; height: 30px; vertical-align: middle; } table.rec td:first-child { text-align: left; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01s !important; transition: none !important; } }
+
+.set { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0 18px; text-align: left; }
+.set button { background: #fff; border: 4px solid var(--ink); border-radius: 16px; box-shadow: 0 5px 0 var(--ink); padding: 10px 16px; font-size: 22px; text-align: left; line-height: 1.35; } .set button small { display: block; font-size: 17px; font-weight: 500; color: #5c6278; }
+.set button b { color: var(--red); } .set button:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+#how .how img { height: 120px; }
+table.rec td:nth-child(2) { white-space: nowrap; }
+#result .sum div { white-space: nowrap; padding: 8px 18px; font-size: 20px; } #result .sum b { font-size: 36px; } #result .sum b small { font-size: 20px; margin-left: 3px; font-family: "fot-udmarugo-large-pr6n", sans-serif; }
+#result .row .btn { font-size: 26px; padding: 12px 22px; white-space: nowrap; } #result .row { flex-wrap: nowrap; }
+</style>
+<script>/* Adobe Fonts のキット（デザイン設定.json の webFontKit） */
+(function(){ var t=document.createElement("script"); t.async=true; t.src="https://use.typekit.net/__KIT__.js"; t.onload=function(){ try { Typekit.load({ async:true }); } catch(e){} }; document.head.appendChild(t); })();</script>
+</head>
+<body>
+<div id="stage">
+  <section class="screen on" id="title">
+    <img class="logo" data-a="logo" alt="もじうちクエスト　キーボードで 文を 打って まものを たおせ！">
+    <div class="cast" id="cast"></div>
+    <div class="now" id="nowSet"></div>
+    <div class="menu">
+      <button class="btn white" id="bHow">あそびかた</button>
+      <button class="btn red" id="bStart" style="font-size:40px;padding:18px 60px">ぼうけんに 出る</button>
+      <button class="btn white" id="bSet">せってい</button>
+      <button class="btn white" id="bRec">きろく</button>
+    </div>
+  </section>
+
+  <section class="screen" id="map">
+    <svg class="path" viewBox="0 0 1280 720" id="mapPath"></svg>
+    <div class="topbar"><button class="btn small white" id="bHome">◀ タイトル</button><div class="ttl" style="color:var(--ink);text-shadow:0 2px 0 #fff">ぼうけんの 地図　― 行き先を えらぼう ―</div></div>
+    <div id="nodes"></div>
+    <div class="guide card"><img data-a="hero" alt=""><div id="mapGuide"></div></div>
+  </section>
+
+  <section class="screen" id="battle">
+    <img id="heroImg" data-a="hero" alt="ゆうしゃ">
+    <img id="enemyImg" alt="">
+    <div id="fx"><div class="slash"></div><div class="dmg num">-1</div></div>
+    <div class="plate" id="heroPlate"><span id="heroName"></span>　<span class="hearts" id="hearts"></span></div>
+    <div class="plate" id="enemyPlate"><span id="enemyName"></span><div class="hpbar"><i id="hp"></i></div></div>
+    <div id="stat">ミス<span class="num" id="sMiss">0</span>回　正しさ<span class="num" id="sAcc">100</span>%</div>
+    <div id="gauge"><span id="gLab">こうげきまで</span><span id="gDots"></span><div class="tb"><i id="tbar"></i></div></div>
+    <div id="judge"></div>
+    <div class="topbar"><button class="btn small white" id="bBack">◀ 地図へ</button><div class="ttl" id="stageTtl"></div>
+      <div class="tools"><button class="tgl" id="bHint"><img data-a="icon_hint" alt="">ヒント</button><button class="tgl" id="bRead"><img data-a="icon_sound" alt="">文を きく</button></div></div>
+    <div class="win" id="msg"><div class="qno" id="qno"></div><div class="say" id="say"></div><div id="tT"></div><div id="tK"></div><div id="tR" class="num"></div><div id="tNote"></div></div>
+    <div id="kb"></div>
+    <div class="hlab" id="hlabL"></div><div class="hlab" id="hlabR"></div>
+    <div class="hand" id="handL"><img data-a="hand_l" alt="左手"><i></i></div><div class="hand" id="handR"><img data-a="hand_r" alt="右手"><i></i></div>
+    <div class="card" id="hbox"><div class="r"><input id="hin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="ここに 文を 入力"><button class="btn red" id="hOk">こたえる！</button></div>
+      <p>漢字に へんかんして、お手本と 同じ 文に しよう。できたら Enterキーか「こたえる！」。</p></div>
+    <div class="card" id="intro">
+      <img class="zuthumb" id="iZu" alt="図解（おすと 大きく なります）">
+      <div class="c"><div class="rule"><b>この ステージで 打つ もの</b><span id="iTheme"></span></div><div class="rule big"><b>きまり</b><span id="iRule"></span></div><div class="grow"></div></div>
+      <div class="c" style="flex:none;width:230px;justify-content:center;gap:12px"><div class="rule" id="iMode" style="text-align:center;font-weight:700"></div><button class="btn red" id="bFight" style="font-size:34px;padding:14px 10px">たたかう！</button></div>
+    </div>
+    <div id="flash"></div>
+  </section>
+
+  <div class="modal" id="hint"><div class="box card"><h2 id="hintTtl">ヒント</h2><img id="hintImg" alt=""><p id="hintTip"></p><div class="row"><button class="btn white small" id="bHintHome">ホームポジションを 見る</button><button class="btn" id="bHintClose">とじる</button></div></div></div>
+  <div class="modal" id="how"><div class="box card"><h2>あそびかた</h2>
+    <div class="how">
+      <div><img data-a="zu_home" alt=""><b>1</b>ホームポジションに 指を おく。人さしゆびは Fと J。</div>
+      <div><img data-a="zu1" alt=""><b>2</b>出てきた 文を ローマ字で 打つ。光る キーと 指が ガイド。</div>
+      <div><img data-a="icon_sword" alt=""><b>3</b>文を 打ちおわると こうげき！ まものの HPを 0に しよう。</div>
+    </div>
+    <p>1つの 文で 5回 まちがえると、まものが こうげきして ハートが 1つ へります。<br>日本語入力は オフ（半角英数）の ままで だいじょうぶ。「し」は shi でも si でも 入ります。<br>漢字に へんかんして 打つ 練習は「せってい」で 切りかえられます。</p>
+    <button class="btn" id="bHowClose">とじる</button></div></div>
+  <div class="modal" id="setting"><div class="box card"><h2>せってい</h2><div class="set" id="setBody"></div><button class="btn" id="bSetClose">とじる</button></div></div>
+  <div class="modal" id="result"><div class="box card">
+    <img class="who" id="rWho" alt=""><div class="big" id="rTtl"></div><p id="rSub"></p>
+    <div class="stars" id="rStars"></div>
+    <div class="sum"><div>正しさ<b class="num" id="rAcc"></b></div><div>ミス<b class="num" id="rNg"></b></div><div id="rSpdLab">速さ（1分間）<b class="num" id="rSpd"></b></div><div>時間<b class="num" id="rTime"></b></div></div>
+    <div class="row" id="rBtns"></div></div></div>
+  <div class="modal" id="rec"><div class="box card"><h2>ぼうけんの きろく</h2>
+    <table class="rec"><thead><tr><th>ステージ</th><th>ほし</th><th>あそんだ 回数</th><th>いちばん よい 正しさ</th><th>いちばん 速い（1分間）</th></tr></thead><tbody id="recBody"></tbody></table>
+    <div class="row"><button class="btn small white" id="bOpenAll"></button><button class="btn small white" id="bReset">きろくを けす</button><button class="btn" id="bRecClose">とじる</button></div></div></div>
+  <div class="modal" id="confirm"><div class="box card" style="width:640px"><p id="cMsg" style="font-size:28px;font-weight:700"></p><div class="row" style="margin-top:14px"><button class="btn white" id="cNo">やめる</button><button class="btn red" id="cYes">はい</button></div></div></div>
+</div>
+
+<script>
+/*__MONDAI__*/
+</script>
+<script>
+"use strict";
+const A = /*__ASSETS__*/{};
+const D = /*__DATA__*/{};
+const $ = id => document.getElementById(id);
+const img = (k, cls) => `<img ${cls ? `class="${cls}" ` : ""}src="${A[k]}" alt="">`;
+document.querySelectorAll("img[data-a]").forEach(e => e.src = A[e.dataset.a]);
+
+/* ---------- きろく（このパソコンの ブラウザーに のこる） ---------- */
+const KEY = "moji-quest-v1";
+let S = { input: "romaji", len: 1, guide: true, timer: false, sound: true, voice: false, openAll: false, st: {} };
+try { const j = JSON.parse(localStorage.getItem(KEY)); if (j && j.st) S = Object.assign(S, j); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const rec = id => S.st[id] || (S.st[id] = { stars: 0, plays: 0, acc: 0, spd: 0 });
+
+/* ---------- 画面の大きさを 窓に 合わせる ---------- */
+function fit() { const k = Math.min(innerWidth / 1280, innerHeight / 720); const s = $("stage").style; s.transform = `translate(${-640 * k}px, ${-360 * k}px) scale(${k})`; }
+addEventListener("resize", fit); fit();
+function show(id) { document.querySelectorAll(".screen").forEach(e => e.classList.toggle("on", e.id === id)); }
+function modal(id, on) { $(id).classList.toggle("on", on !== false); }
+
+/* ---------- おと（ブラウザーで 鳴らす。音声ファイルは 使わない） ---------- */
+let AC = null;
+function tone(f, t0, len, type, vol) { if (!S.sound) return; try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume();
+  const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + t0; o.type = type || "square"; o.frequency.setValueAtTime(f, t);
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || 0.12, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + len); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + len + 0.02); } catch (e) {} }
+const SE = {
+  type: () => tone(880, 0, .035, "triangle", .05),
+  miss: () => tone(140, 0, .12, "sawtooth", .1),
+  tap: () => tone(660, 0, .06, "triangle", .08),
+  ok: () => { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .08, .16)); },
+  hit: () => { tone(160, .2, .18, "sawtooth", .16); tone(90, .26, .2, "square", .12); },
+  ng: () => { tone(196, 0, .22, "sawtooth", .12); tone(147, .2, .34, "sawtooth", .12); },
+  win: () => { [523, 523, 523, 698, 880, 784, 880, 1047].forEach((f, i) => tone(f, i * .13, i > 5 ? .5 : .14)); },
+  lose: () => { [392, 349, 311, 262].forEach((f, i) => tone(f, i * .22, .3, "triangle", .14)); },
+  appear: () => { [220, 262, 220, 196].forEach((f, i) => tone(f, i * .1, .14, "square", .08)); }
+};
+function speak(t) { if (!("speechSynthesis" in window)) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "ja-JP"; u.rate = 0.85; speechSynthesis.speak(u); }
+
+/* ---------- タイトルと せってい ---------- */
+const LEN = ["", "ふつう", "多い（2ばい）", "たっぷり（3ばい）"];
+const SET = [
+  ["input", () => `入力の しかた：<b>${S.input === "romaji" ? "ローマ字で 打つ" : "漢字に へんかんして 打つ"}</b><small>${S.input === "romaji" ? "1文字ずつ ローマ字で 打ちます（日本語入力は オフ）" : "日本語入力を オンに して、お手本と 同じ 文を 入れます"}</small>`, () => { S.input = S.input === "romaji" ? "henkan" : "romaji"; }],
+  ["len", () => `もんだいの 数：<b>${LEN[S.len]}</b><small>多いほど、まものの HPと ハートが ふえます</small>`, () => { S.len = S.len % 3 + 1; }],
+  ["guide", () => `ローマ字の ガイド：<b>${S.guide ? "あり" : "なし"}</b><small>つぎに 打つ 文字・キー・指を 光らせます</small>`, () => { S.guide = !S.guide; }],
+  ["timer", () => `時間で こうげき：<b>${S.timer ? "あり" : "なし"}</b><small>「あり」に すると、時間が たつと まものが こうげきします</small>`, () => { S.timer = !S.timer; }],
+  ["sound", () => `おと：<b>${S.sound ? "あり" : "なし"}</b><small>キーを 打つ 音や こうげきの 音</small>`, () => { S.sound = !S.sound; }],
+  ["voice", () => `よみあげ：<b>${S.voice ? "あり" : "なし"}</b><small>打つ 文を 声で 読みます</small>`, () => { S.voice = !S.voice; if (S.voice) speak("文を よみあげます"); }]
+];
+function drawSet() { $("setBody").innerHTML = SET.map((s, i) => `<button data-i="${i}">${s[1]()}</button>`).join("");
+  $("setBody").querySelectorAll("button").forEach(b => b.onclick = () => { SET[+b.dataset.i][2](); save(); SE.tap(); drawSet(); drawTitle(); }); }
+function drawTitle() {
+  $("title").style.backgroundImage = `url(${A.bg_title})`;
+  const c = [["hero", 70, 230], ["enemy1", 320, 180], ["enemy2", 505, 180], ["enemy3", 690, 185], ["enemy4", 875, 180], ["enemy5", 1040, 230]];
+  $("cast").innerHTML = c.map((v, i) => `<img class="bob" src="${A[v[0]]}" style="left:${v[1]}px;width:${v[2]}px;animation-delay:${-i * .4}s" alt="">`).join("");
+  $("nowSet").innerHTML = `入力：${S.input === "romaji" ? "ローマ字" : "漢字へんかん"}<br>もんだいの 数：${LEN[S.len]}`;
+}
+$("bStart").onclick = () => { SE.tap(); drawMap(); show("map"); };
+$("bHow").onclick = () => { SE.tap(); modal("how"); }; $("bHowClose").onclick = () => modal("how", false);
+$("bSet").onclick = () => { SE.tap(); drawSet(); modal("setting"); }; $("bSetClose").onclick = () => modal("setting", false);
+$("bRec").onclick = () => { SE.tap(); drawRec(); modal("rec"); }; $("bRecClose").onclick = () => modal("rec", false);
+
+/* ---------- 地図 ---------- */
+const POS = [[190, 420], [430, 250], [700, 450], [930, 235], [1128, 420]];
+const unlocked = i => S.openAll || i === 0 || rec(D.stages[i - 1].id).stars > 0;
+function drawMap() {
+  $("map").style.backgroundImage = `url(${A.bg_map})`;
+  let p = ""; for (let i = 0; i < POS.length - 1; i++) p += `<line x1="${POS[i][0]}" y1="${POS[i][1]}" x2="${POS[i + 1][0]}" y2="${POS[i + 1][1]}" stroke="${unlocked(i + 1) ? "#e4572e" : "#8b90a3"}" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round"/>`;
+  $("mapPath").innerHTML = p;
+  let nextSet = false;
+  $("nodes").innerHTML = D.stages.map((s, i) => { const r = rec(s.id), open = unlocked(i), isNext = open && !r.stars && !nextSet; if (isNext) nextSet = true;
+    const stars = [1, 2, 3].map(n => img(n <= r.stars ? "icon_star" : "icon_star_off")).join("");
+    return `<button class="node ${open ? "" : "lock"} ${r.stars ? "clear" : ""} ${isNext ? "next" : ""}" style="left:${POS[i][0]}px;top:${POS[i][1]}px" data-i="${i}" ${open ? "" : "aria-disabled='true'"}>
+      <div class="pic"><span class="no num">${s.id}</span>${img(s.img, "en")}${open ? "" : img("icon_lock", "lk")}</div><div class="nm">${s.name}</div><div class="st">${open ? stars : ""}</div></button>`; }).join("");
+  $("nodes").querySelectorAll(".node").forEach(b => b.onclick = () => { const i = +b.dataset.i; if (!unlocked(i)) { SE.ng(); $("mapGuide").textContent = "そこは まだ 行けないよ。前の まものを たおそう！"; return; } SE.tap(); startStage(i); });
+  const all = D.stages.every(s => rec(s.id).stars > 0);
+  $("mapGuide").textContent = all ? "ぜんぶ クリア！ ほしを 3つに できるかな？" : "まるい ボタンを おして、まものに ちょうせん しよう！";
+}
+$("bHome").onclick = () => { SE.tap(); drawTitle(); show("title"); };
+
+/* ---------- キーボードの 図 ---------- */
+const ROWS = ["1234567890-", "qwertyuiop", "asdfghjkl;", "zxcvbnm,./"], OFF = [0, 30, 46, 76];
+const FIN = {}; [["qaz1", 0, "L", 1], ["wsx2", 1, "L", 2], ["edc3", 2, "L", 3], ["rfvtgb45", 3, "L", 4], ["yhnujm67", 3, "R", 5], ["ik8,", 2, "R", 3], ["ol9.", 1, "R", 2], ["p0;/-", 0, "R", 1]].forEach(v => v[0].split("").forEach(ch => FIN[ch] = { f: v[1], hand: v[2], col: v[3] }));
+const FNAME = ["小ゆび", "くすりゆび", "中ゆび", "人さしゆび"], FPOS = [[9, 25], [19.5, 16], [30, 12], [40.5, 17]];   // 手の 絵の 指先（60mm の 中の 位置）
+$("kb").innerHTML = ROWS.map((r, y) => r.split("").map((ch, x) => `<div class="k num f${FIN[ch].col} ${ch === "f" || ch === "j" ? "home" : ""}" data-k="${ch}" style="left:${OFF[y] + x * 60}px;top:${y * 53}px">${ch.toUpperCase()}</div>`).join("")).join("");
+const keyEl = ch => $("kb").querySelector(`.k[data-k="${ch === '"' ? "" : ch}"]`);
+function showNext(ch) {
+  $("kb").querySelectorAll(".k.next").forEach(e => e.classList.remove("next"));
+  ["L", "R"].forEach(h => { $("hand" + h).lastChild.style.display = "none"; $("hlab" + h).textContent = ""; });
+  if (!ch || !FIN[ch] || !S.guide) return; const f = FIN[ch]; keyEl(ch).classList.add("next");
+  const dot = $("hand" + f.hand).lastChild, x = f.hand === "L" ? FPOS[f.f][0] : 60 - FPOS[f.f][0];
+  dot.style.left = (x / 60 * 200) + "px"; dot.style.top = (FPOS[f.f][1] / 60 * 200) + "px"; dot.style.display = "block";
+  $("hlab" + f.hand).textContent = (f.hand === "L" ? "左手の " : "右手の ") + FNAME[f.f];
+}
+
+/* ---------- たたかい ---------- */
+let B = null;
+const life = () => [0, 3, 4, 5][S.len];
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function setPhase(p) { B.phase = p; const b = $("battle"); b.className = "screen on" + (p === "intro" ? " intro" : "") + (p === "q" ? " q" : "") + (S.input === "henkan" ? " henkan" : "") + (S.guide ? "" : " noguide") + (S.timer ? " timer" : ""); }
+function startStage(i) {
+  const s = D.stages[i], n = Math.min(s.hp * S.len, s.list.length);
+  B = { i, s, max: n, hp: n, q: shuffle(s.list).slice(0, n), life: life(), ok: 0, miss: 0, keys: 0, gauge: 0, n: 0, T: null, t0: 0, used: 0, lock: false, phase: "intro" };
+  $("battle").style.backgroundImage = `url(${A[s.bg]})`;
+  $("stageTtl").textContent = `ステージ ${s.id}　${s.name}`;
+  $("heroName").textContent = D.hero; $("enemyName").textContent = s.enemy;
+  const e = $("enemyImg"); e.src = A[s.img]; e.className = ""; e.style.opacity = 1; e.alt = s.enemy;
+  $("iTheme").textContent = s.theme; $("iRule").textContent = s.rule; $("iZu").src = A[s.zu];
+  $("iMode").textContent = S.input === "romaji" ? "ローマ字で 打つ" : "漢字に へんかんして 打つ";
+  drawStatus(); show("battle"); setPhase("intro");
+  $("qno").style.display = "none"; $("tT").textContent = $("tK").textContent = $("tR").textContent = $("tNote").textContent = "";
+  $("say").style.display = ""; $("say").innerHTML = `${s.enemy}が あらわれた！<small>「${s.say}」</small>`;
+  SE.appear(); e.classList.add("a-shake"); setTimeout(() => e.classList.remove("a-shake"), 500);
+}
+function drawStatus() {
+  let h = ""; for (let k = 0; k < life(); k++) h += img(k < B.life ? "icon_heart" : "icon_heart_off"); $("hearts").innerHTML = h;
+  $("hp").style.width = (B.hp / B.max * 100) + "%";
+  $("gDots").innerHTML = [0, 1, 2, 3, 4].map(k => `<b class="${k < B.gauge ? "on" : ""}"></b>`).join(" ");
+  $("sMiss").textContent = B.miss; $("sAcc").textContent = acc();
+}
+const acc = () => B.keys + B.miss ? Math.round(B.keys / (B.keys + B.miss) * 100) : 100;
+function drawType() {
+  const P = B.P;
+  if (S.input === "henkan") { $("tT").textContent = P[0]; $("tK").textContent = "よみ：" + P[1]; return; }
+  const v = B.T.view();
+  $("tT").textContent = P[0];
+  $("tK").innerHTML = v.list.map(c => c.space ? " " : `<span class="${c.state}">${c.k}</span>`).join("");
+  let h = "", first = true; v.list.forEach(c => { if (c.space) { h += " "; return; } h += `<span class="done">${c.typed}</span>`;
+    if (c.rest) { if (first && c.state === "now") { h += `<span class="nx">${c.rest[0]}</span><span class="rest">${c.rest.slice(1)}</span>`; first = false; } else h += `<span class="rest">${c.rest}</span>`; } });
+  const R = $("tR"); R.innerHTML = h; const n = R.textContent.length; R.style.fontSize = Math.min(B.s.kind === "word" ? 36 : 34, Math.floor(1150 / (n * 0.68))) + "px";
+  $("tT").style.fontSize = Math.min(B.s.kind === "word" ? 44 : 42, Math.floor(1160 / P[0].length)) + "px"; $("tK").style.fontSize = Math.min(26, Math.floor(1160 / P[1].length)) + "px";
+  showNext(v.next);
+}
+function nextQ() {
+  B.n++; B.lock = false; B.P = B.q[B.n - 1]; B.T = new Romaji.Typer(B.P[1]); if (!B.t0) B.t0 = Date.now(); B.qStart = Date.now();
+  B.tMax = B.tLeft = S.input === "romaji" ? B.T.total() * 1.3 + 6 : B.P[0].length * 2.5 + 12;
+  setPhase("q"); $("say").style.display = "none"; $("qno").style.display = ""; $("qno").textContent = `${B.n} / ${B.max}`;
+  $("judge").className = ""; $("tNote").textContent = S.input === "romaji" && B.n === 1 ? "キーボードで そのまま 打とう（日本語入力は オフ）" : "";
+  drawType(); drawStatus(); if (S.input === "henkan") { $("hin").value = ""; setTimeout(() => $("hin").focus(), 30); } if (S.voice) speak(B.P[0]);
+}
+function anim(el, cls, ms) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); setTimeout(() => el.classList.remove(cls), ms || 500); }
+// ローマ字モード：キーを 1つ 打つ
+function press(ch) {
+  if (!B || B.phase !== "q" || B.lock || S.input !== "romaji") return;
+  const r = B.T.key(ch), el = keyEl(ch);
+  if (r.ok) { B.keys++; SE.type(); if (el) anim(el, "down", 90); if (r.end) return done(); drawType(); drawStatus(); return; }
+  B.miss++; B.gauge++; SE.miss(); if (el) anim(el, "err", 260); $("tNote").textContent = "ちがう キーだよ。光って いる キーを 見よう。";
+  drawStatus(); if (B.gauge >= 5) attack("この 文で ミスが 5回に なった！");
+}
+// へんかんモード：入れた 文を お手本と くらべる
+const norm = s => s.replace(/[\s　]/g, "");
+function submit() {
+  if (!B || B.phase !== "q" || B.lock || S.input !== "henkan") return; const v = norm($("hin").value), t = norm(B.P[0]); if (!v) return;
+  if (v === t) { B.keys += t.length; return done(); }
+  B.miss++; let k = 0; while (k < v.length && k < t.length && v[k] === t[k]) k++;
+  $("tT").innerHTML = `<span class="okc">${t.slice(0, k)}</span>` + (k < t.length ? `<span class="bad">${t[k]}</span>${t.slice(k + 1)}` : "");
+  $("tNote").textContent = k < t.length ? `赤い 文字「${t[k]}」の ところから ちがうよ。なおして もういちど。` : "お手本より 長いよ。よぶんな 文字を けそう。";
+  attack("お手本と ちがう ところが あった！"); setTimeout(() => $("hin").focus(), 700);
+}
+function attack(why) {
+  B.lock = true; B.gauge = 0; B.life--; SE.ng(); const J = $("judge"); J.textContent = "まものの こうげき！"; J.className = "ng go";
+  anim($("enemyImg"), "a-lungeE"); setTimeout(() => { anim($("heroImg"), "a-hurt"); anim($("flash"), "go"); }, 200);
+  if (why && S.input === "romaji") $("tNote").textContent = why + " ハートが 1つ へった。";
+  drawStatus(); B.tLeft = B.tMax;
+  setTimeout(() => { J.className = ""; if (B.life <= 0) return finish(false); B.lock = false; }, 800);
+}
+function done() {
+  B.lock = true; B.ok++; B.hp--; B.gauge = 0; B.used += Date.now() - B.qStart; SE.ok(); SE.hit(); const J = $("judge"); J.textContent = ["せいかい！", "ナイス！", "その ちょうし！"][B.ok % 3]; J.className = "ok go";
+  if (S.input === "romaji") { drawType(); showNext(""); } else $("tT").innerHTML = `<span class="okc">${B.P[0]}</span>`;
+  anim($("heroImg"), "a-lunge", 420); anim($("fx"), "go", 1000); setTimeout(() => anim($("enemyImg"), "a-hurt"), 180); drawStatus();
+  setTimeout(() => { if (B.hp <= 0) return finish(true); nextQ(); }, 780);
+}
+function finish(win) {
+  const s = B.s, r = rec(s.id), sec = Math.round((Date.now() - B.t0) / 1000), a = acc(), spd = B.used > 0 ? Math.round(B.keys / (B.used / 60000)) : 0; r.plays++;
+  let stars = 0; if (win) { stars = S.input === "romaji" ? (a >= 95 ? 3 : a >= 85 ? 2 : 1) : (B.miss === 0 ? 3 : B.miss <= 2 ? 2 : 1); r.stars = Math.max(r.stars, stars); r.acc = Math.max(r.acc, a); r.spd = Math.max(r.spd, spd); } save();
+  B.phase = "end"; showNext(""); const last = B.i === D.stages.length - 1;
+  if (win) { $("enemyImg").classList.add("a-fall"); SE.win(); } else SE.lose();
+  setTimeout(() => {
+    $("rWho").src = A[win ? "hero" : s.img];
+    $("rTtl").textContent = win ? (last ? "もじうちクエスト クリア！" : `${s.enemy}を たおした！`) : "ゆうしゃは たおれた…";
+    $("rSub").textContent = win ? (last ? "おめでとう！ 長い 文も もう こわくない！" : (stars === 3 ? "ほとんど ミスなし！ すばらしい！" : "やったね！ つぎは ほし 3つを めざそう。")) : "だいじょうぶ。ゆっくり、正しく 打てば かてる。もういちど ちょうせん しよう！";
+    $("rStars").innerHTML = [1, 2, 3].map(n => `<img src="${A[n <= stars ? "icon_star" : "icon_star_off"]}" class="${n <= stars ? "got" : ""}" style="animation-delay:${n * .25}s" alt="">`).join("");
+    $("rAcc").innerHTML = a + "<small>%</small>"; $("rNg").innerHTML = B.miss + "<small>回</small>"; $("rSpd").innerHTML = spd + "<small>" + (S.input === "romaji" ? "打" : "字") + "</small>"; $("rTime").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+    let b = `<button class="btn white" id="rMap">地図へ</button><button class="btn ${win ? "white" : "red"}" id="rAgain">もういちど</button>`;
+    if (win && !last) b += `<button class="btn red" id="rNext">つぎの ステージへ ▶</button>`;
+    $("rBtns").innerHTML = b;
+    $("rMap").onclick = () => { modal("result", false); drawMap(); show("map"); };
+    $("rAgain").onclick = () => { modal("result", false); startStage(B.i); };
+    if ($("rNext")) $("rNext").onclick = () => { modal("result", false); startStage(B.i + 1); };
+    modal("result");
+  }, win ? 1000 : 700);
+}
+// 時間で こうげき（せっていで「あり」の とき）
+setInterval(() => { if (!B || B.phase !== "q" || B.lock || !S.timer || document.querySelector(".modal.on")) return; B.tLeft -= 0.1; $("tbar").style.width = Math.max(0, B.tLeft / B.tMax * 100) + "%"; if (B.tLeft <= 0) attack("時間ぎれ！"); }, 100);
+$("bFight").onclick = () => { SE.tap(); nextQ(); };
+$("hOk").onclick = submit;
+$("bBack").onclick = () => { SE.tap(); if (B && B.phase === "q") ask("たたかいを やめて、地図へ もどりますか？", () => { B.phase = "end"; drawMap(); show("map"); }); else { drawMap(); show("map"); } };
+function openHint() { SE.tap(); $("hintTtl").textContent = "ヒント：" + B.s.rule; $("hintImg").src = A[B.s.zu]; $("hintTip").textContent = B.s.tip; modal("hint"); }
+$("bHint").onclick = openHint; $("iZu").onclick = openHint; $("bHintClose").onclick = () => { modal("hint", false); if (S.input === "henkan" && B && B.phase === "q") $("hin").focus(); };
+$("bHintHome").onclick = () => { $("hintTtl").textContent = "ホームポジション"; $("hintImg").src = A.zu_home; $("hintTip").textContent = "打ちおわったら、指を もとの 場所に もどそう。"; };
+$("bRead").onclick = () => { if (B && B.P) speak(B.P[0]); };
+const CODE = { Minus: "-", Comma: ",", Period: ".", Semicolon: ";", Slash: "/" };
+addEventListener("keydown", e => {
+  if (document.querySelector(".modal.on")) { if (e.key === "Escape") document.querySelectorAll(".modal.on").forEach(m => { if (m.id !== "result") m.classList.remove("on"); }); return; }
+  if (!$("battle").classList.contains("on") || !B) return;
+  if (e.key === "Enter") { if (B.phase === "intro") { e.preventDefault(); $("bFight").click(); } else if (B.phase === "q" && S.input === "henkan" && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); submit(); } return; }
+  if (S.input !== "romaji" || B.phase !== "q" || e.ctrlKey || e.metaKey || e.altKey) return;
+  let ch = ""; const c = e.code || "";
+  if (/^Key[A-Z]$/.test(c)) ch = c[3].toLowerCase(); else if (/^Digit[0-9]$/.test(c)) ch = c[5]; else if (CODE[c]) ch = CODE[c]; else if (e.key && e.key.length === 1 && /[a-z0-9,.\-;\/]/i.test(e.key)) ch = e.key.toLowerCase();
+  if (!ch) return; e.preventDefault(); press(ch);
+});
+
+/* ---------- きろく ---------- */
+function drawRec() {
+  $("recBody").innerHTML = D.stages.map(s => { const r = rec(s.id); return `<tr><td><span class="num">${s.id}</span>　${s.name}（${s.enemy}）</td><td>${[1, 2, 3].map(n => img(n <= r.stars ? "icon_star" : "icon_star_off")).join("")}</td><td class="num">${r.plays}</td><td class="num">${r.acc ? r.acc + "%" : "－"}</td><td class="num">${r.spd || "－"}</td></tr>`; }).join("");
+  $("bOpenAll").textContent = S.openAll ? "じゅんばんに すすむ ように もどす" : "先生用：ぜんぶの ステージを ひらく";
+}
+$("bOpenAll").onclick = () => { S.openAll = !S.openAll; save(); drawRec(); };
+$("bReset").onclick = () => ask("きろくを ぜんぶ けします。よろしいですか？", () => { S.st = {}; S.openAll = false; save(); drawRec(); });
+let onYes = null;
+function ask(m, f) { $("cMsg").textContent = m; onYes = f; modal("confirm"); }
+$("cNo").onclick = () => modal("confirm", false); $("cYes").onclick = () => { modal("confirm", false); if (onYes) onYes(); };
+drawTitle();
+</script>
+</body>
+</html>
