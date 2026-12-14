@@ -44,6 +44,8 @@ button:focus-visible { outline: 5px solid #fff; outline-offset: 3px; }
 .node .no { position: absolute; left: -12px; top: -12px; width: 50px; height: 50px; border-radius: 50%; background: var(--red); color: #fff; font-size: 28px; line-height: 44px; border: 4px solid var(--ink); }
 .node .nm { display: inline-block; margin-top: 8px; background: var(--ink); color: #fff; border-radius: 12px; padding: 5px 12px; font-size: 21px; white-space: nowrap; }
 .node .st { margin-top: 4px; height: 34px; } .node .st img { width: 32px; height: 32px; margin: 0 1px; }
+.node.fin .pic { background: #3a2a5c; border-color: #f2b632; } .node.fin .pic img.en, #enemyImg.fin { filter: hue-rotate(250deg) saturate(1.5) drop-shadow(0 0 10px #f2b632); } .node.fin .no { background: #f2b632; color: var(--ink); }
+#battle.boss .hearts, #battle.boss #gDots { display: none; } #battle.boss #gauge .tb { display: block; } #battle.boss #tbar { background: var(--red); } #battle.boss #gauge { font-size: 20px; }
 .node.lock .pic { background: #cfd3e0; } .node.lock .pic img.en { filter: brightness(0) opacity(.25); } .node.lock .lk { position: absolute; width: 70px; height: 70px; }
 .node.clear .pic { border-color: var(--green); } .node.next .pic { border-color: var(--red); animation: bob 1.6s ease-in-out infinite; }
 #map .guide { position: absolute; left: 24px; bottom: 20px; width: 560px; padding: 14px 20px; font-size: 22px; line-height: 1.5; display: flex; gap: 14px; align-items: center; }
@@ -200,7 +202,7 @@ table.rec td:nth-child(2) { white-space: nowrap; }
       <div><img data-a="zu1" alt=""><b>2</b>出てきた 文を ローマ字で 打つ。光る キーと 指が ガイド。</div>
       <div><img data-a="icon_sword" alt=""><b>3</b>文を 打ちおわると こうげき！ まものの HPを 0に しよう。</div>
     </div>
-    <p>1つの 文で 5回 まちがえると、まものが こうげきして ハートが 1つ へります。<br>日本語入力は オフ（半角英数）の ままで だいじょうぶ。「し」は shi でも si でも 入ります。<br>漢字に へんかんして 打つ 練習は「せってい」で 切りかえられます。</p>
+    <p>1つの 文で 5回 まちがえると、まものが こうげきして ハートが 1つ へります。<br>日本語入力は オフ（半角英数）の ままで だいじょうぶ。「し」は shi でも si でも 入ります。<br>漢字に へんかんして 打つ 練習は「せってい」で 切りかえられます。<br>5つの ステージを クリアすると「さいごの たたかい」。3分で 500文字を 打ち、正しさ 97%いじょうで 勝ちです。</p>
     <button class="btn" id="bHowClose">とじる</button></div></div>
   <div class="modal" id="setting"><div class="box card"><h2>せってい</h2><div class="set" id="setBody"></div><button class="btn" id="bSetClose">とじる</button></div></div>
   <div class="modal" id="result"><div class="box card">
@@ -280,20 +282,20 @@ $("bSet").onclick = () => { SE.tap(); drawSet(); modal("setting"); }; $("bSetClo
 $("bRec").onclick = () => { SE.tap(); drawRec(); modal("rec"); }; $("bRecClose").onclick = () => modal("rec", false);
 
 /* ---------- 地図 ---------- */
-const POS = [[190, 420], [430, 250], [700, 450], [930, 235], [1128, 420]];
-const unlocked = i => S.openAll || i === 0 || rec(D.stages[i - 1].id).stars > 0;
+const POS = [[170, 400], [385, 245], [610, 440], [820, 235], [1010, 450], [1150, 215]];
+const unlocked = i => S.openAll || i === 0 || rec((i < D.stages.length ? D.stages[i - 1] : D.stages[D.stages.length - 1]).id).stars > 0;
 function drawMap() {
   $("map").style.backgroundImage = `url(${A.bg_map})`;
   let p = ""; for (let i = 0; i < POS.length - 1; i++) p += `<line x1="${POS[i][0]}" y1="${POS[i][1]}" x2="${POS[i + 1][0]}" y2="${POS[i + 1][1]}" stroke="${unlocked(i + 1) ? "#e4572e" : "#8b90a3"}" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round"/>`;
   $("mapPath").innerHTML = p;
   let nextSet = false;
-  $("nodes").innerHTML = D.stages.map((s, i) => { const r = rec(s.id), open = unlocked(i), isNext = open && !r.stars && !nextSet; if (isNext) nextSet = true;
+  $("nodes").innerHTML = D.stages.concat([D.final]).map((s, i) => { const r = rec(s.id), open = unlocked(i), isNext = open && !r.stars && !nextSet; if (isNext) nextSet = true;
     const stars = [1, 2, 3].map(n => img(n <= r.stars ? "icon_star" : "icon_star_off")).join("");
-    return `<button class="node ${open ? "" : "lock"} ${r.stars ? "clear" : ""} ${isNext ? "next" : ""}" style="left:${POS[i][0]}px;top:${POS[i][1]}px" data-i="${i}" ${open ? "" : "aria-disabled='true'"}>
-      <div class="pic"><span class="no num">${s.id}</span>${img(s.img, "en")}${open ? "" : img("icon_lock", "lk")}</div><div class="nm">${s.name}</div><div class="st">${open ? stars : ""}</div></button>`; }).join("");
+    return `<button class="node ${s.final ? "fin" : ""} ${open ? "" : "lock"} ${r.stars ? "clear" : ""} ${isNext ? "next" : ""}" style="left:${POS[i][0]}px;top:${POS[i][1]}px" data-i="${i}" ${open ? "" : "aria-disabled='true'"}>
+      <div class="pic"><span class="no num">${s.final ? "★" : s.id}</span>${img(s.img, "en")}${open ? "" : img("icon_lock", "lk")}</div><div class="nm">${s.name}</div><div class="st">${open ? stars : ""}</div></button>`; }).join("");
   $("nodes").querySelectorAll(".node").forEach(b => b.onclick = () => { const i = +b.dataset.i; if (!unlocked(i)) { SE.ng(); $("mapGuide").textContent = "そこは まだ 行けないよ。前の まものを たおそう！"; return; } SE.tap(); startStage(i); });
-  const all = D.stages.every(s => rec(s.id).stars > 0);
-  $("mapGuide").textContent = all ? "ぜんぶ クリア！ ほしを 3つに できるかな？" : "まるい ボタンを おして、まものに ちょうせん しよう！";
+  const all = D.stages.every(s => rec(s.id).stars > 0), fin = rec(D.final.id).stars > 0;
+  $("mapGuide").textContent = fin ? "大魔王も たおした！ ほしを 3つに できるかな？" : all ? "さいごの たたかいが ひらいた！ 大魔王に ちょうせん しよう！" : "まるい ボタンを おして、まものに ちょうせん しよう！";
 }
 $("bHome").onclick = () => { SE.tap(); drawTitle(); show("title"); };
 
@@ -314,33 +316,37 @@ function showNext(ch) {
 
 /* ---------- たたかい ---------- */
 let B = null;
+const ST = D.stages.concat([D.final]);   // 5つの ステージ ＋ さいごの たたかい
+const mode = () => B && B.boss ? "romaji" : S.input;
 const life = () => [0, 3, 4, 5][S.len];
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function setPhase(p) { B.phase = p; const b = $("battle"); b.className = "screen on" + (p === "intro" ? " intro" : "") + (p === "q" ? " q" : "") + (S.input === "henkan" ? " henkan" : "") + (S.guide ? "" : " noguide") + (S.timer ? " timer" : ""); }
+function setPhase(p) { B.phase = p; const b = $("battle"); b.className = "screen on" + (p === "intro" ? " intro" : "") + (p === "q" ? " q" : "") + (mode() === "henkan" ? " henkan" : "") + (S.guide ? "" : " noguide") + (S.timer && !B.boss ? " timer" : "") + (B.boss ? " boss" : ""); }
 function startStage(i) {
-  const s = D.stages[i], n = Math.min(s.hp * S.len, s.list.length);
-  B = { i, s, max: n, hp: n, q: shuffle(s.list).slice(0, n), life: life(), ok: 0, miss: 0, keys: 0, gauge: 0, n: 0, T: null, t0: 0, used: 0, lock: false, phase: "intro" };
+  const s = ST[i], boss = !!s.final, n = boss ? s.goal : Math.min(s.hp * S.len, s.list.length);
+  B = { i, s, boss, left: boss ? s.sec : 0, max: n, hp: n, q: boss ? shuffle([].concat(...D.stages.map(x => x.list))) : shuffle(s.list).slice(0, n), life: life(), ok: 0, miss: 0, keys: 0, gauge: 0, n: 0, T: null, t0: 0, used: 0, lock: false, phase: "intro" };
   $("battle").style.backgroundImage = `url(${A[s.bg]})`;
-  $("stageTtl").textContent = `ステージ ${s.id}　${s.name}`;
+  $("stageTtl").textContent = boss ? s.name : `ステージ ${s.id}　${s.name}`;
   $("heroName").textContent = D.hero; $("enemyName").textContent = s.enemy;
-  const e = $("enemyImg"); e.src = A[s.img]; e.className = ""; e.style.opacity = 1; e.alt = s.enemy;
+  const e = $("enemyImg"); e.src = A[s.img]; e.className = boss ? "fin" : ""; e.style.opacity = 1; e.alt = s.enemy;
   $("iTheme").textContent = s.theme; $("iRule").textContent = s.rule; $("iZu").src = A[s.zu];
-  $("iMode").textContent = S.input === "romaji" ? "ローマ字で 打つ" : "漢字に へんかんして 打つ";
+  $("iMode").textContent = mode() === "romaji" ? "ローマ字で 打つ" : "漢字に へんかんして 打つ";
   drawStatus(); show("battle"); setPhase("intro");
   $("qno").style.display = "none"; $("tT").textContent = $("tK").textContent = $("tR").textContent = $("tNote").textContent = "";
-  $("say").style.display = ""; $("say").innerHTML = `${s.enemy}が あらわれた！<small>「${s.say}」</small>`;
+  $("say").style.display = ""; $("gLab").textContent = "こうげきまで"; $("say").innerHTML = `${s.enemy}が あらわれた！<small>「${s.say}」</small>`;
   SE.appear(); e.classList.add("a-shake"); setTimeout(() => e.classList.remove("a-shake"), 500);
 }
 function drawStatus() {
   let h = ""; for (let k = 0; k < life(); k++) h += img(k < B.life ? "icon_heart" : "icon_heart_off"); $("hearts").innerHTML = h;
+  if (B.boss) { B.hp = Math.max(0, B.max - B.keys); const t = Math.max(0, Math.ceil(B.left - 1e-6)); $("gLab").textContent = `のこり ${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; $("tbar").style.width = Math.max(0, B.left / B.s.sec * 100) + "%";
+    if (B.phase === "q") $("qno").textContent = `打った 文字 ${B.keys} / ${B.max}`; }
   $("hp").style.width = (B.hp / B.max * 100) + "%";
   $("gDots").innerHTML = [0, 1, 2, 3, 4].map(k => `<b class="${k < B.gauge ? "on" : ""}"></b>`).join(" ");
   $("sMiss").textContent = B.miss; $("sAcc").textContent = acc();
 }
-const acc = () => B.keys + B.miss ? Math.round(B.keys / (B.keys + B.miss) * 100) : 100;
+const acc = () => B.keys + B.miss ? (B.boss ? Math.floor(B.keys / (B.keys + B.miss) * 1000) / 10 : Math.round(B.keys / (B.keys + B.miss) * 100)) : 100;
 function drawType() {
   const P = B.P;
-  if (S.input === "henkan") { $("tT").textContent = P[0]; $("tK").textContent = "よみ：" + P[1]; return; }
+  if (mode() === "henkan") { $("tT").textContent = P[0]; $("tK").textContent = "よみ：" + P[1]; return; }
   const v = B.T.view();
   $("tT").textContent = P[0];
   $("tK").innerHTML = v.list.map(c => c.space ? " " : `<span class="${c.state}">${c.k}</span>`).join("");
@@ -351,25 +357,25 @@ function drawType() {
   showNext(v.next);
 }
 function nextQ() {
-  B.n++; B.lock = false; B.P = B.q[B.n - 1]; B.T = new Romaji.Typer(B.P[1]); if (!B.t0) B.t0 = Date.now(); B.qStart = Date.now();
-  B.tMax = B.tLeft = S.input === "romaji" ? B.T.total() * 1.3 + 6 : B.P[0].length * 2.5 + 12;
+  B.n++; B.lock = false; B.P = B.q[(B.n - 1) % B.q.length]; B.T = new Romaji.Typer(B.P[1]); if (!B.t0) B.t0 = Date.now(); B.qStart = Date.now();
+  B.tMax = B.tLeft = mode() === "romaji" ? B.T.total() * 1.3 + 6 : B.P[0].length * 2.5 + 12;
   setPhase("q"); $("say").style.display = "none"; $("qno").style.display = ""; $("qno").textContent = `${B.n} / ${B.max}`;
-  $("judge").className = ""; $("tNote").textContent = S.input === "romaji" && B.n === 1 ? "キーボードで そのまま 打とう（日本語入力は オフ）" : "";
-  drawType(); drawStatus(); if (S.input === "henkan") { $("hin").value = ""; setTimeout(() => $("hin").focus(), 30); } if (S.voice) speak(B.P[0]);
+  $("judge").className = ""; $("tNote").textContent = mode() === "romaji" && B.n === 1 ? "キーボードで そのまま 打とう（日本語入力は オフ）" : "";
+  drawType(); drawStatus(); if (mode() === "henkan") { $("hin").value = ""; setTimeout(() => $("hin").focus(), 30); } if (S.voice) speak(B.P[0]);
 }
 function anim(el, cls, ms) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); setTimeout(() => el.classList.remove(cls), ms || 500); }
 // ローマ字モード：キーを 1つ 打つ
 function press(ch) {
-  if (!B || B.phase !== "q" || B.lock || S.input !== "romaji") return;
+  if (!B || B.phase !== "q" || B.lock || mode() !== "romaji") return;
   const r = B.T.key(ch), el = keyEl(ch);
-  if (r.ok) { B.keys++; SE.type(); if (el) anim(el, "down", 90); if (r.end) return done(); drawType(); drawStatus(); return; }
-  B.miss++; B.gauge++; SE.miss(); if (el) anim(el, "err", 260); $("tNote").textContent = "ちがう キーだよ。光って いる キーを 見よう。";
-  drawStatus(); if (B.gauge >= 5) attack("この 文で ミスが 5回に なった！");
+  if (r.ok) { B.keys++; SE.type(); if (el) anim(el, "down", 90); if (B.boss && B.keys >= B.max) { drawType(); drawStatus(); return finishBoss(); } if (r.end) return done(); drawType(); drawStatus(); return; }
+  B.miss++; if (!B.boss) B.gauge++; SE.miss(); if (el) anim(el, "err", 260); $("tNote").textContent = "ちがう キーだよ。光って いる キーを 見よう。";
+  drawStatus(); if (B.boss) { $("tNote").textContent = `ちがう キーだよ。正しさ ${acc()}%（97%いじょうで 勝ち）`; return; } if (B.gauge >= 5) attack("この 文で ミスが 5回に なった！");
 }
 // へんかんモード：入れた 文を お手本と くらべる
 const norm = s => s.replace(/[\s　]/g, "");
 function submit() {
-  if (!B || B.phase !== "q" || B.lock || S.input !== "henkan") return; const v = norm($("hin").value), t = norm(B.P[0]); if (!v) return;
+  if (!B || B.phase !== "q" || B.lock || mode() !== "henkan") return; const v = norm($("hin").value), t = norm(B.P[0]); if (!v) return;
   if (v === t) { B.keys += t.length; return done(); }
   B.miss++; let k = 0; while (k < v.length && k < t.length && v[k] === t[k]) k++;
   $("tT").innerHTML = `<span class="okc">${t.slice(0, k)}</span>` + (k < t.length ? `<span class="bad">${t[k]}</span>${t.slice(k + 1)}` : "");
@@ -379,29 +385,47 @@ function submit() {
 function attack(why) {
   B.lock = true; B.gauge = 0; B.life--; SE.ng(); const J = $("judge"); J.textContent = "まものの こうげき！"; J.className = "ng go";
   anim($("enemyImg"), "a-lungeE"); setTimeout(() => { anim($("heroImg"), "a-hurt"); anim($("flash"), "go"); }, 200);
-  if (why && S.input === "romaji") $("tNote").textContent = why + " ハートが 1つ へった。";
+  if (why && mode() === "romaji") $("tNote").textContent = why + " ハートが 1つ へった。";
   drawStatus(); B.tLeft = B.tMax;
   setTimeout(() => { J.className = ""; if (B.life <= 0) return finish(false); B.lock = false; }, 800);
 }
 function done() {
-  B.lock = true; B.ok++; B.hp--; B.gauge = 0; B.used += Date.now() - B.qStart; SE.ok(); SE.hit(); const J = $("judge"); J.textContent = ["せいかい！", "ナイス！", "その ちょうし！"][B.ok % 3]; J.className = "ok go";
-  if (S.input === "romaji") { drawType(); showNext(""); } else $("tT").innerHTML = `<span class="okc">${B.P[0]}</span>`;
+  B.lock = true; B.ok++; if (!B.boss) B.hp--; B.gauge = 0; B.used += Date.now() - B.qStart; SE.ok(); SE.hit(); const J = $("judge"); J.textContent = ["せいかい！", "ナイス！", "その ちょうし！"][B.ok % 3]; J.className = "ok go";
+  if (mode() === "romaji") { drawType(); showNext(""); } else $("tT").innerHTML = `<span class="okc">${B.P[0]}</span>`;
   anim($("heroImg"), "a-lunge", 420); anim($("fx"), "go", 1000); setTimeout(() => anim($("enemyImg"), "a-hurt"), 180); drawStatus();
-  setTimeout(() => { if (B.hp <= 0) return finish(true); nextQ(); }, 780);
+  const me = B; setTimeout(() => { if (B !== me || B.phase !== "q") return; if (B.hp <= 0 && !B.boss) return finish(true); nextQ(); }, B.boss ? 420 : 780);
+}
+// さいごの たたかい：3分で 500文字、正しさ 97%いじょうで 勝ち
+function finishBoss() {
+  if (B.phase === "end") return; const s = B.s, r = rec(s.id), sec = Math.round(s.sec - B.left), tot = B.keys + B.miss, a = acc(), reach = B.keys >= s.goal, win = reach && B.keys / tot >= s.acc / 100;
+  const spd = sec > 0 ? Math.round(B.keys / (sec / 60)) : 0; r.plays++; r.acc = Math.max(r.acc, a); r.spd = Math.max(r.spd, spd);
+  let stars = 0; if (win) { stars = B.miss === 0 ? 3 : a >= 98.5 ? 2 : 1; r.stars = Math.max(r.stars, stars); } save();
+  B.phase = "end"; B.lock = true; showNext(""); if (win) { $("enemyImg").classList.add("a-fall"); SE.win(); } else SE.lose();
+  setTimeout(() => {
+    $("rWho").src = A[win ? "hero" : s.img];
+    $("rTtl").textContent = win ? "大魔王を たおした！ クリア！" : reach ? "500文字 打てたが、正しさが たりない…" : "時間ぎれ…";
+    $("rSub").textContent = win ? "おめでとう！ 速く、正しく 打てる ように なった！" : reach ? `正しさは ${a}%。${s.acc}%いじょうで 勝ちです。ゆっくり 正しく、もういちど！` : `3分で ${B.keys}文字。あと ${s.goal - B.keys}文字でした。もういちど ちょうせん しよう！`;
+    $("rStars").innerHTML = [1, 2, 3].map(n => `<img src="${A[n <= stars ? "icon_star" : "icon_star_off"]}" class="${n <= stars ? "got" : ""}" style="animation-delay:${n * .25}s" alt="">`).join("");
+    $("rAcc").innerHTML = a + "<small>%</small>"; $("rNg").innerHTML = B.miss + "<small>回</small>"; $("rSpd").innerHTML = spd + "<small>打</small>"; $("rTime").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+    $("rBtns").innerHTML = `<button class="btn white" id="rMap">地図へ</button><button class="btn ${win ? "white" : "red"}" id="rAgain">もういちど</button>`;
+    $("rMap").onclick = () => { modal("result", false); drawMap(); show("map"); };
+    $("rAgain").onclick = () => { modal("result", false); startStage(B.i); };
+    modal("result");
+  }, win ? 1000 : 700);
 }
 function finish(win) {
   const s = B.s, r = rec(s.id), sec = Math.round((Date.now() - B.t0) / 1000), a = acc(), spd = B.used > 0 ? Math.round(B.keys / (B.used / 60000)) : 0; r.plays++;
-  let stars = 0; if (win) { stars = S.input === "romaji" ? (a >= 95 ? 3 : a >= 85 ? 2 : 1) : (B.miss === 0 ? 3 : B.miss <= 2 ? 2 : 1); r.stars = Math.max(r.stars, stars); r.acc = Math.max(r.acc, a); r.spd = Math.max(r.spd, spd); } save();
+  let stars = 0; if (win) { stars = mode() === "romaji" ? (a >= 95 ? 3 : a >= 85 ? 2 : 1) : (B.miss === 0 ? 3 : B.miss <= 2 ? 2 : 1); r.stars = Math.max(r.stars, stars); r.acc = Math.max(r.acc, a); r.spd = Math.max(r.spd, spd); } save();
   B.phase = "end"; showNext(""); const last = B.i === D.stages.length - 1;
   if (win) { $("enemyImg").classList.add("a-fall"); SE.win(); } else SE.lose();
   setTimeout(() => {
     $("rWho").src = A[win ? "hero" : s.img];
-    $("rTtl").textContent = win ? (last ? "もじうちクエスト クリア！" : `${s.enemy}を たおした！`) : "ゆうしゃは たおれた…";
-    $("rSub").textContent = win ? (last ? "おめでとう！ 長い 文も もう こわくない！" : (stars === 3 ? "ほとんど ミスなし！ すばらしい！" : "やったね！ つぎは ほし 3つを めざそう。")) : "だいじょうぶ。ゆっくり、正しく 打てば かてる。もういちど ちょうせん しよう！";
+    $("rTtl").textContent = win ? `${s.enemy}を たおした！` : "ゆうしゃは たおれた…";
+    $("rSub").textContent = win ? (last ? "おめでとう！ さいごの たたかい（大魔王）が ひらいた！" : (stars === 3 ? "ほとんど ミスなし！ すばらしい！" : "やったね！ つぎは ほし 3つを めざそう。")) : "だいじょうぶ。ゆっくり、正しく 打てば かてる。もういちど ちょうせん しよう！";
     $("rStars").innerHTML = [1, 2, 3].map(n => `<img src="${A[n <= stars ? "icon_star" : "icon_star_off"]}" class="${n <= stars ? "got" : ""}" style="animation-delay:${n * .25}s" alt="">`).join("");
-    $("rAcc").innerHTML = a + "<small>%</small>"; $("rNg").innerHTML = B.miss + "<small>回</small>"; $("rSpd").innerHTML = spd + "<small>" + (S.input === "romaji" ? "打" : "字") + "</small>"; $("rTime").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+    $("rAcc").innerHTML = a + "<small>%</small>"; $("rNg").innerHTML = B.miss + "<small>回</small>"; $("rSpd").innerHTML = spd + "<small>" + (mode() === "romaji" ? "打" : "字") + "</small>"; $("rTime").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
     let b = `<button class="btn white" id="rMap">地図へ</button><button class="btn ${win ? "white" : "red"}" id="rAgain">もういちど</button>`;
-    if (win && !last) b += `<button class="btn red" id="rNext">つぎの ステージへ ▶</button>`;
+    if (win) b += `<button class="btn red" id="rNext">${last ? "さいごの たたかいへ ▶" : "つぎの ステージへ ▶"}</button>`;
     $("rBtns").innerHTML = b;
     $("rMap").onclick = () => { modal("result", false); drawMap(); show("map"); };
     $("rAgain").onclick = () => { modal("result", false); startStage(B.i); };
@@ -410,20 +434,22 @@ function finish(win) {
   }, win ? 1000 : 700);
 }
 // 時間で こうげき（せっていで「あり」の とき）
-setInterval(() => { if (!B || B.phase !== "q" || B.lock || !S.timer || document.querySelector(".modal.on")) return; B.tLeft -= 0.1; $("tbar").style.width = Math.max(0, B.tLeft / B.tMax * 100) + "%"; if (B.tLeft <= 0) attack("時間ぎれ！"); }, 100);
+setInterval(() => { if (!B || B.phase !== "q" || document.querySelector(".modal.on")) return;
+  if (B.boss) { if (B.lock) return; B.left -= 0.1; drawStatus(); if (B.left <= 0) { B.left = 0; finishBoss(); } return; }
+  if (B.lock || !S.timer) return; B.tLeft -= 0.1; $("tbar").style.width = Math.max(0, B.tLeft / B.tMax * 100) + "%"; if (B.tLeft <= 0) attack("時間ぎれ！"); }, 100);
 $("bFight").onclick = () => { SE.tap(); nextQ(); };
 $("hOk").onclick = submit;
 $("bBack").onclick = () => { SE.tap(); if (B && B.phase === "q") ask("たたかいを やめて、地図へ もどりますか？", () => { B.phase = "end"; drawMap(); show("map"); }); else { drawMap(); show("map"); } };
 function openHint() { SE.tap(); $("hintTtl").textContent = "ヒント：" + B.s.rule; $("hintImg").src = A[B.s.zu]; $("hintTip").textContent = B.s.tip; modal("hint"); }
-$("bHint").onclick = openHint; $("iZu").onclick = openHint; $("bHintClose").onclick = () => { modal("hint", false); if (S.input === "henkan" && B && B.phase === "q") $("hin").focus(); };
+$("bHint").onclick = openHint; $("iZu").onclick = openHint; $("bHintClose").onclick = () => { modal("hint", false); if (mode() === "henkan" && B && B.phase === "q") $("hin").focus(); };
 $("bHintHome").onclick = () => { $("hintTtl").textContent = "ホームポジション"; $("hintImg").src = A.zu_home; $("hintTip").textContent = "打ちおわったら、指を もとの 場所に もどそう。"; };
 $("bRead").onclick = () => { if (B && B.P) speak(B.P[0]); };
 const CODE = { Minus: "-", Comma: ",", Period: ".", Semicolon: ";", Slash: "/" };
 addEventListener("keydown", e => {
   if (document.querySelector(".modal.on")) { if (e.key === "Escape") document.querySelectorAll(".modal.on").forEach(m => { if (m.id !== "result") m.classList.remove("on"); }); return; }
   if (!$("battle").classList.contains("on") || !B) return;
-  if (e.key === "Enter") { if (B.phase === "intro") { e.preventDefault(); $("bFight").click(); } else if (B.phase === "q" && S.input === "henkan" && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); submit(); } return; }
-  if (S.input !== "romaji" || B.phase !== "q" || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "Enter") { if (B.phase === "intro") { e.preventDefault(); $("bFight").click(); } else if (B.phase === "q" && mode() === "henkan" && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); submit(); } return; }
+  if (mode() !== "romaji" || B.phase !== "q" || e.ctrlKey || e.metaKey || e.altKey) return;
   let ch = ""; const c = e.code || "";
   if (/^Key[A-Z]$/.test(c)) ch = c[3].toLowerCase(); else if (/^Digit[0-9]$/.test(c)) ch = c[5]; else if (CODE[c]) ch = CODE[c]; else if (e.key && e.key.length === 1 && /[a-z0-9,.\-;\/]/i.test(e.key)) ch = e.key.toLowerCase();
   if (!ch) return; e.preventDefault(); press(ch);
@@ -431,7 +457,7 @@ addEventListener("keydown", e => {
 
 /* ---------- きろく ---------- */
 function drawRec() {
-  $("recBody").innerHTML = D.stages.map(s => { const r = rec(s.id); return `<tr><td><span class="num">${s.id}</span>　${s.name}（${s.enemy}）</td><td>${[1, 2, 3].map(n => img(n <= r.stars ? "icon_star" : "icon_star_off")).join("")}</td><td class="num">${r.plays}</td><td class="num">${r.acc ? r.acc + "%" : "－"}</td><td class="num">${r.spd || "－"}</td></tr>`; }).join("");
+  $("recBody").innerHTML = ST.map(s => { const r = rec(s.id); return `<tr><td><span class="num">${s.final ? "★" : s.id}</span>　${s.name}（${s.enemy}）</td><td>${[1, 2, 3].map(n => img(n <= r.stars ? "icon_star" : "icon_star_off")).join("")}</td><td class="num">${r.plays}</td><td class="num">${r.acc ? r.acc + "%" : "－"}</td><td class="num">${r.spd || "－"}</td></tr>`; }).join("");
   $("bOpenAll").textContent = S.openAll ? "じゅんばんに すすむ ように もどす" : "先生用：ぜんぶの ステージを ひらく";
 }
 $("bOpenAll").onclick = () => { S.openAll = !S.openAll; save(); drawRec(); };

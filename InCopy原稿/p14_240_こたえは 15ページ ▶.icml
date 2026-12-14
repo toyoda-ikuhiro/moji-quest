@@ -280,9 +280,9 @@
             xmlns:dc="http://purl.org/dc/elements/1.1/"
             xmlns:xmpG="http://ns.adobe.com/xap/1.0/g/"
             xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#">
-         <xmp:CreateDate>2026-12-13T11:28:21+09:00</xmp:CreateDate>
-         <xmp:MetadataDate>2026-12-13T11:28:21+09:00</xmp:MetadataDate>
-         <xmp:ModifyDate>2026-12-13T11:28:21+09:00</xmp:ModifyDate>
+         <xmp:CreateDate>2026-12-14T21:26:03+09:00</xmp:CreateDate>
+         <xmp:MetadataDate>2026-12-14T21:26:03+09:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2026-12-14T21:26:03+09:00</xmp:ModifyDate>
          <xmp:CreatorTool>Adobe InDesign 22.0 (Macintosh)</xmp:CreatorTool>
          <xmp:PageInfo>
             <rdf:Seq>
@@ -295,21 +295,21 @@
                </rdf:li>
             </rdf:Seq>
          </xmp:PageInfo>
-         <xmpMM:InstanceID>xmp.iid:b40a3f93-bd5f-43ba-94f9-b993ab262935</xmpMM:InstanceID>
-         <xmpMM:DocumentID>xmp.did:626dae0b-ff86-4500-9af7-4c95196d4b81</xmpMM:DocumentID>
-         <xmpMM:OriginalDocumentID>xmp.did:626dae0b-ff86-4500-9af7-4c95196d4b81</xmpMM:OriginalDocumentID>
+         <xmpMM:InstanceID>xmp.iid:de1ba380-0680-43db-bf46-787e807f7af6</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:81d4b8da-a2b8-473a-9dee-e1ba1444e9b7</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:81d4b8da-a2b8-473a-9dee-e1ba1444e9b7</xmpMM:OriginalDocumentID>
          <xmpMM:History>
             <rdf:Seq>
                <rdf:li rdf:parseType="Resource">
                   <stEvt:action>created</stEvt:action>
-                  <stEvt:instanceID>xmp.iid:626dae0b-ff86-4500-9af7-4c95196d4b81</stEvt:instanceID>
-                  <stEvt:when>2026-12-13T11:28:21+09:00</stEvt:when>
+                  <stEvt:instanceID>xmp.iid:81d4b8da-a2b8-473a-9dee-e1ba1444e9b7</stEvt:instanceID>
+                  <stEvt:when>2026-12-14T21:26:03+09:00</stEvt:when>
                   <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
                </rdf:li>
                <rdf:li rdf:parseType="Resource">
                   <stEvt:action>saved</stEvt:action>
-                  <stEvt:instanceID>xmp.iid:b40a3f93-bd5f-43ba-94f9-b993ab262935</stEvt:instanceID>
-                  <stEvt:when>2026-12-13T11:28:21+09:00</stEvt:when>
+                  <stEvt:instanceID>xmp.iid:de1ba380-0680-43db-bf46-787e807f7af6</stEvt:instanceID>
+                  <stEvt:when>2026-12-14T21:26:03+09:00</stEvt:when>
                   <stEvt:softwareAgent>Adobe InDesign 22.0 (Macintosh)</stEvt:softwareAgent>
                   <stEvt:changed>/</stEvt:changed>
                </rdf:li>

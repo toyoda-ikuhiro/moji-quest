@@ -40,6 +40,26 @@ const CODE = { '-': 'Minus', ',': 'Comma', '.': 'Period', ';': 'Semicolon', '/':
     if (i === 0) log.push('文の まどの 中か: ' + await js(`Math.round($('tNote').getBoundingClientRect().bottom) + '/' + Math.round($('msg').getBoundingClientRect().bottom)`));
     await js(`modal("result", false)`);
   }
+  // さいごの たたかい（3分で 500文字・正しさ 97%いじょう）
+  log.push('さいごの たたかいが ひらいたか: ' + await js(`drawMap(), [...document.querySelectorAll('.node')].map(n=>n.classList.contains('lock')?'×':'○').join('')`));
+  const boss = async (name, missEvery, shots) => {
+    await js(`drawMap(); show("map"); document.querySelectorAll('.node')[5].click()`); await sleep(400); if (shots) await shot(P('ゲーム_21_さいごのたたかい.png'));
+    await js(`$("bFight").click()`); await sleep(250); let n = 0, g2 = 0, shotN2 = 0;
+    while (await js('B.phase') !== 'end' && g2++ < 60) {
+      if (await js('B.phase !== "q" || B.lock')) { await sleep(100); continue; }
+      const keys = await js(`(()=>{ const v=B.T.view(); return v.list.filter(c=>!c.space&&c.state!=="done").map(c=>c.rest).join(""); })()`);
+      if (shots && g2 > 2 && !shotN2++) { for (const k of keys.slice(0, 9)) await hit(k); await hit('1'); await sleep(200); await shot(P('ゲーム_22_さいごのたたかい_打つ.png')); continue; }
+      for (const k of keys) { if (missEvery && ++n % missEvery === 0) await hit('1'); await hit(k); if (await js('B.phase') === 'end') break; }
+      await sleep(200);
+    }
+    await sleep(2300); log.push(`さいごの たたかい${name}: ` + await js(`$("rTtl").textContent + ' ／' + $("rSub").textContent + ' 打った' + B.keys + ' 正しさ' + $("rAcc").textContent + ' ミス' + $("rNg").textContent + ' 速さ' + $("rSpd").textContent + ' 時間' + $("rTime").textContent + ' ほし' + document.querySelectorAll('#rStars img.got').length`));
+    if (shots) await shot(P('ゲーム_23_さいごのたたかい_けっか.png')); await js(`modal("result", false)`);
+  };
+  await boss('（25回に 1回 ミス）', 25, false); log.push('  まだ ほし: ' + await js('rec(6).stars'));
+  await boss('（1回 ミス）', 0, true);
+  await js(`startStage(5); $("bFight").click(); true`); await sleep(300); for (const k of 'qqq') await hit(k); await js('B.left = 0.4; true'); await sleep(2200);
+  log.push('さいごの たたかい（時間ぎれ）: ' + await js(`$("rTtl").textContent + ' ／' + $("rSub").textContent`)); await shot(P('ゲーム_24_さいごのたたかい_時間ぎれ.png')); await js(`modal("result", false)`);
+  await js(`S.input="henkan"; startStage(5); $("bFight").click(); true`); await sleep(300); log.push('へんかんの せっていでも ローマ字で 打つか: ' + await js(`!$("battle").classList.contains("henkan") && getComputedStyle($("kb")).display !== "none"`)); await js('B.phase="end"; S.input="romaji"; true');
   // へんかんモード
   await js(`S.input="henkan"; startStage(3); $("bFight").click()`); await sleep(400); await shot(P('ゲーム_14_へんかんモード.png'));
   await js(`$("hin").value = B.P[0].slice(0, 3) + "ん" + B.P[0].slice(4); submit()`); await sleep(1100); await shot(P('ゲーム_15_へんかん_ちがい.png'));
