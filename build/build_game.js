@@ -15,6 +15,13 @@ const TK = JSON.parse(rd('デザイン設定.json')), D = JSON.parse(rd('ゲー�
 const colors = Object.keys(TK.color).map(k => `--${k}: ${TK.color[k].hex};`).join(' ');
 let h = rd('build/game_template.html');
 if (XMAS) { D.final.img = 'enemy6'; const a = 'filter: hue-rotate(250deg) saturate(1.5) drop-shadow'; if (!h.includes(a)) throw new Error('大魔王の 色がえの CSSが 見つからない'); h = h.replace(a, 'filter: drop-shadow').replace('<title>もじうちクエスト', '<title>もじうちクエスト クリスマス版'); }
+// クリスマス版だけ：BGM（build/bgm_xmas.js）と 音楽の ボタンを 入れる
+if (XMAS) { const put = (a, b) => { if (h.split(a).length !== 2) throw new Error('入れる 場所が 見つからない：' + a); h = h.replace(a, () => b); }, btn = '<button class="tgl bgmb"></button>';
+  put('\nconst POS = [[', '\n' + rd('build/bgm_xmas.js') + 'const POS = [[');
+  put('― 行き先を えらぼう ―</div></div>', `― 行き先を えらぼう ―</div><div class="tools">${btn}</div></div>`);
+  put('<div class="tools"><button class="tgl" id="bHint">', `<div class="tools">${btn}<button class="tgl" id="bHint">`);
+  put('<section class="screen on" id="title">', `<section class="screen on" id="title"><div class="bgmt">${btn}</div>`);
+  put('</style>', '.bgmb.off { opacity: .75; } .bgmt { position: absolute; right: 22px; top: 112px; z-index: 5; }\n</style>'); }
 h = h.replace('/*__COLORS__*/', colors).replace('__KIT__', TK.webFontKit).replace('/*__MONDAI__*/', () => rd('build/romaji.js')).replace('/*__ASSETS__*/{}', () => JSON.stringify(A)).replace('/*__DATA__*/{}', () => JSON.stringify(D));
 fs.writeFileSync(path.join(ROOT, OUT), h);
 console.log('OK ' + OUT, (h.length / 1024 / 1024).toFixed(2) + 'MB', '素材', Object.keys(A).length);
