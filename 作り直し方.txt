@@ -37,3 +37,10 @@
 ・node build/build_game.js クリスマス → もじうちクエスト_クリスマス.html
 ・確認：node build/test_xmas.js → プレビュー/クリスマス_*.png
 ・クリスマス版の 音楽（2026-12-21）：build/bgm_xmas.js の BGM_T に 3曲（ひいらぎ かざろう・雪原の たたかい・世の人 忘るな（決戦）。もとの 歌は 権利の 切れた 昔の歌。rock: true が 戦いの 音色）。直したら node build/build_game.js クリスマス → node build/test_bgm.js で 確認。通常版には 入らない。
+・クリスマス版の 大きい 絵と 動き（2026-12-21）。もとは After Effects で 作った コマ。順番：
+  1. osascript run_illustrator.applescript "$PWD/クリスマス動き部品_Illustrator.jsx" → 図版_クリスマス/動き部品/（部品ごとに レイヤーを 分けた 絵）
+  2. osascript run_aftereffects.applescript "$PWD/build/ae_run.jsx" → 動き/クリスマス_動き.aep・動き/コマ/・動き/クリスマス_動き見本.mp4（40秒ほど。まちがいは build/ae_err.aepx に 出る）
+  3. python3 build/sheet_motion.py → 動き/シート/*.webp と 動き/道すじ.json（「端が 切れて いる」と 出たら 動きを 小さく する）
+  4. node build/build_game.js クリスマス → node build/test_anim.js 出力フォルダ、test_xmas.js、test_bgm.js で 確認
+  画面の 配置は build/anim_xmas.css、動かす しくみは build/anim_xmas.js。通常版には 入らない。Illustrator・After Effects を ほかの 作業で 使って いない ときに 動かす。
+・クリスマス版の 点数（2026-12-21）：build/score_xmas.js の はじめの PT に 数字（100点から、40文字 ミスなしで ＋10、20文字の 中で 2文字 まちがいで −10）。確認は node build/test_score.js 出力フォルダ。通常版には 入らない。

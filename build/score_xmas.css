@@ -1,0 +1,13 @@
+/* ---------- クリスマス版：点数 ---------- */
+#score { position: absolute; left: 322px; top: 236px; background: rgba(255,255,255,.95); border: 3px solid var(--ink); border-radius: 12px; padding: 4px 12px; font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+#score .num { color: var(--red); } #ptNum { font-size: 28px; line-height: 1; min-width: 50px; text-align: right; } #ptRun { font-size: 20px; display: inline-block; min-width: 25px; text-align: right; }
+#score .pb { width: 90px; height: 12px; border: 2px solid var(--ink); border-radius: 8px; overflow: hidden; background: #fff; } #ptBar { display: block; height: 100%; width: 0; background: var(--green); }
+#battle:not(.q) #score { display: none; }
+#ptPop { position: absolute; left: 322px; top: 284px; font-size: 28px; font-weight: 700; color: #fff; -webkit-text-stroke: 8px var(--ink); paint-order: stroke fill; white-space: nowrap; opacity: 0; pointer-events: none; z-index: 6; }
+#ptPop.up { color: #ffe14d; } #ptPop.down { color: #ffb3a6; } #ptPop.go { animation: ptpop 1.9s both; }
+@keyframes ptpop { 0% { opacity: 0; transform: translateY(14px) scale(.7); } 12% { opacity: 1; transform: scale(1.08); } 20%, 80% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10px); } }
+#result .sum { gap: 12px; margin-bottom: 6px; } #result .sum .pt { background: #fff3c4; border-color: var(--gold); } #rPtSub { font-size: 19px; margin: 0 0 14px; }
+#how .box p { font-size: 19px; line-height: 1.45; margin: 8px 0; } #how .how img { max-height: 120px; }
+#rec .box { width: 1200px; max-width: 1200px; padding-top: 14px; padding-bottom: 14px; } #rec table.rec td { padding-top: 4px; padding-bottom: 4px; } #rec table.rec th { white-space: nowrap; font-size: 17px; } #rec table.rec { margin-bottom: 10px; }
+#rec table.rec td:first-child { white-space: nowrap; }
+#rec table.rec { font-size: 21px; } #rec table.rec th { font-size: 15px; padding-left: 6px; padding-right: 6px; }

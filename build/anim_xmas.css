@@ -1,0 +1,13 @@
+/* ---------- クリスマス版：大きい 絵と After Effects の 動き ---------- */
+.spr { background-repeat: no-repeat; pointer-events: none; will-change: transform; }
+#heroImg, #enemyImg, #fx, #rWho { display: none !important; }
+#sprL, #sprR, #fxL, #fxR { position: absolute; top: -24px; width: 417px; height: 417px; z-index: 3; } #sprL, #fxL { left: -44px; } #sprR, #fxR { left: 908px; } #fxL, #fxR { top: 0; z-index: 4; visibility: hidden; }
+#dmg { position: absolute; left: 1046px; top: 130px; width: 140px; text-align: center; font-size: 92px; color: #fff; -webkit-text-stroke: 14px var(--red); paint-order: stroke fill; z-index: 5; opacity: 0; pointer-events: none; }
+#heroPlate { left: 322px; top: 92px; } #enemyPlate { left: 600px; top: 92px; width: 364px; } #stat { left: 322px; top: 170px; } #gauge { left: 600px; top: 190px; width: 364px; }
+#judge { left: 322px; width: 640px; top: 238px; z-index: 6; } .topbar { z-index: 7; }
+#msg { top: 334px; height: 164px; padding: 2px 24px; z-index: 2; } #tT { line-height: 1.14; } #tK { line-height: 1.2; margin-top: 0; } #tR { height: 42px; line-height: 1.2; margin-top: 2px; } #tNote { font-size: 18px; height: 22px; line-height: 22px; } #msg .say { line-height: 1.4; }
+#kb { top: 503px; } .hand { top: 522px; } .hlab { top: 501px; } #msg .qno { right: 296px; top: -48px; } #battle.intro #msg { height: 108px; } #battle.intro #intro { top: 456px; height: 252px; } #intro { top: 505px; height: 206px; } #hbox { top: 512px; }
+#cast .spr { position: absolute; bottom: auto; }
+.node .pic .spr { position: absolute; left: -47px; top: -59px; width: 220px; height: 220px; }
+#sprW { width: 250px; height: 250px; margin: -50px auto -34px; }
+.node .no, .node .lk { z-index: 1; }

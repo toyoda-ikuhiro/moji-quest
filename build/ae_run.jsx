@@ -1,0 +1,1 @@
+﻿try { $.evalFile(new File(File($.fileName).parent.parent.fsName + "/動き作成_AfterEffects.jsx")); } catch(e) { app.endSuppressDialogs(false); var c = app.project.items.addComp("err", 100, 100, 1, 1, 12); c.comment = "ERR line " + e.line + ": " + e.toString(); app.project.save(new File(File($.fileName).parent.fsName + "/ae_err.aepx")); }
